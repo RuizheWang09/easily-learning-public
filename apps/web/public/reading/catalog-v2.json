@@ -1,8 +1,10 @@
 {
   "schemaVer": 2,
-  "generatedAt": "2026-11-28T11:56:58.646Z",
-  "checkedAt": "2026-11-28",
-  "warnings": [],
+  "generatedAt": "2026-11-29T12:07:02.315Z",
+  "checkedAt": "2026-11-29",
+  "warnings": [
+    "NASA: Error: NASA 没有合格英文正文"
+  ],
   "articles": [
     {
       "id": "voa-5345471",
