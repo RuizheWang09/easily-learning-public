@@ -1,10 +1,8 @@
 {
   "schemaVer": 2,
-  "generatedAt": "2026-11-29T12:07:02.315Z",
-  "checkedAt": "2026-11-29",
-  "warnings": [
-    "NASA: Error: NASA 没有合格英文正文"
-  ],
+  "generatedAt": "2026-11-30T13:54:41.127Z",
+  "checkedAt": "2026-11-30",
+  "warnings": [],
   "articles": [
     {
       "id": "voa-5345471",
@@ -491,6 +489,31 @@
       "latestContentVersion": "b94526cb9ee809a6f50aef941ca77bc91853509b227d771d85e6d1ee181a42e5",
       "bytes": 5475,
       "sha256": "c6e1216e5116aaf5ba58ec2bc304eff8259f1ec18eab79c55f381c351fd9faea"
+    },
+    {
+      "id": "nasa-2ebc18f56ead699c",
+      "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
+      "description": "NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency’s Northro",
+      "source": "NASA",
+      "sourceUrl": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
+      "publishedAt": "2026-11-29",
+      "license": "NASA 教育与信息用途文本",
+      "credit": "Source: NASA. Text only; no NASA endorsement implied.",
+      "level": "B2",
+      "genre": "science",
+      "wordCount": 345,
+      "goals": [
+        "general"
+      ],
+      "examVocabulary": {
+        "ielts": 55,
+        "cet4": 56,
+        "cet6": 54
+      },
+      "paragraphCount": 12,
+      "latestContentVersion": "9398fa5700b67bf2fe5b0c718a0bea46d55486d5c06c2864f64b70fced0a3499",
+      "bytes": 2696,
+      "sha256": "418e069f88740bcef2e18897333e48a23f282520cfe97689dd48b5daa5ee68a1"
     },
     {
       "id": "nasa-4378329187ef56e6",
