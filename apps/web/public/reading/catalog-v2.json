@@ -1,7 +1,7 @@
 {
   "schemaVer": 2,
-  "generatedAt": "2026-12-01T21:24:26.671Z",
-  "checkedAt": "2026-12-01",
+  "generatedAt": "2026-12-03T02:33:28.199Z",
+  "checkedAt": "2026-12-03",
   "warnings": [],
   "articles": [
     {
@@ -489,6 +489,60 @@
       "latestContentVersion": "b94526cb9ee809a6f50aef941ca77bc91853509b227d771d85e6d1ee181a42e5",
       "bytes": 5475,
       "sha256": "c6e1216e5116aaf5ba58ec2bc304eff8259f1ec18eab79c55f381c351fd9faea"
+    },
+    {
+      "id": "nasa-508a5fbc36540070",
+      "title": "NASA Data Captures El Niño’s Kelvin Waves Off California Coastline",
+      "description": "El Niño’s impacts were on full display in Southern California coastal cities this past November when a slow-moving pulse of high sea level called a Kelvin wave lifted waters by 12 ",
+      "source": "NASA",
+      "sourceUrl": "https://www.nasa.gov/missions/swot/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline/",
+      "publishedAt": "2026-12-02",
+      "license": "NASA 教育与信息用途文本",
+      "credit": "Source: NASA. Text only; no NASA endorsement implied.",
+      "level": "B2",
+      "genre": "science",
+      "wordCount": 625,
+      "goals": [
+        "general",
+        "ielts",
+        "cet6"
+      ],
+      "examVocabulary": {
+        "ielts": 86,
+        "cet4": 80,
+        "cet6": 75
+      },
+      "paragraphCount": 11,
+      "latestContentVersion": "06476039e07c9113e8ede8534a7875b22a4cd5488888828db6b9f5839c91267b",
+      "bytes": 4344,
+      "sha256": "af24378212b64d2fc9bd0116c1a03b69ad5bc3ecc581e87a82dd76bddc7cf26c"
+    },
+    {
+      "id": "nasa-a391007f29d10a7f",
+      "title": "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth",
+      "description": "On Nov. 17, astronauts, cosmonauts, their families, and members of the NASA workforce gathered at Space Center Houston to celebrate the Expedition 74 crew’s return from a science e",
+      "source": "NASA",
+      "sourceUrl": "https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/",
+      "publishedAt": "2026-12-02",
+      "license": "NASA 教育与信息用途文本",
+      "credit": "Source: NASA. Text only; no NASA endorsement implied.",
+      "level": "B2",
+      "genre": "science",
+      "wordCount": 645,
+      "goals": [
+        "general",
+        "ielts",
+        "cet6"
+      ],
+      "examVocabulary": {
+        "ielts": 111,
+        "cet4": 102,
+        "cet6": 101
+      },
+      "paragraphCount": 15,
+      "latestContentVersion": "983897330fbec9fc47984a47eda47ea5243e87715d20da21c55fc4eff4669140",
+      "bytes": 4655,
+      "sha256": "393bee2e6c0fd904c62cb872dca58105d4a42d37084f2f471b588e7e594fbaac"
     },
     {
       "id": "nasa-2ebc18f56ead699c",

@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01T21:24:26.671Z",
-  "checkedAt": "2026-12-01",
+  "generatedAt": "2026-12-03T02:33:28.199Z",
+  "checkedAt": "2026-12-03",
   "sources": [
     "https://learningenglish.voanews.com/api/zmg_pl-vomx-tpeymtm",
     "https://learningenglish.voanews.com/api/zbmroml-vomx-tpeqboo_",
@@ -1175,6 +1175,82 @@
         "ielts": 74,
         "cet4": 53,
         "cet6": 44
+      }
+    },
+    {
+      "id": "nasa-508a5fbc36540070",
+      "title": "NASA Data Captures El Niño’s Kelvin Waves Off California Coastline",
+      "description": "El Niño’s impacts were on full display in Southern California coastal cities this past November when a slow-moving pulse of high sea level called a Kelvin wave lifted waters by 12 ",
+      "paragraphs": [
+        "El Niño’s impacts were on full display in Southern California coastal cities this past November when a slow-moving pulse of high sea level called a Kelvin wave lifted waters by 12 to 16 inches (30 to 40 centimeters), increasing the likelihood of high-tide flooding. That Kelvin wave can be seen crawling up the coastline in a new NASA visualization based on data from the SWOT (Surface Water and Ocean Topography) satellite, a joint mission between NASA and the French space agency CNES (Centre National d’Études Spatiales).",
+        "“Seeing Kelvin waves sharply with SWOT fills the gaps between sparse gauges, so every coastal city can better prepare for flooding,” said Nadya Vinogradova Shiffer, SWOT program scientist at NASA Headquarters in Washington.",
+        "The visualization shows the evolution of several Kelvin waves between April and November starting in the eastern Pacific Ocean. As a Kelvin wave begins along the equator, it spreads east until reaching South America. From Ecuador, these pulses of higher sea level, which appear in red, diverge north and south. The Kelvin wave climbing north hugs Central America and Mexico before finally arriving in Southern California at the end of September. A separate Kelvin wave, which isn’t as visible in the visualization, heads south down the western coast of South America.",
+        "Unlike the breaking waves seen at the beach, Kelvin waves are massive internal ocean pulses that can span up to 1,000 miles long and about 30 miles wide (1,609 kilometers long, 48 kilometers wide), spreading from the heart of El Niño in the tropics. Like underwater freeways, they transfer heat from west to east across the Pacific, kickstarting the weather phenomenon.",
+        "By June, high sea levels in the Pacific had spread from Ecuador through the Central American coast and into the Sea of Cortez, between Baja California and mainland Mexico. By September, they had crept around the tip of Baja and up toward California’s coastline.",
+        "“Imagine pouring syrup on the plate next to your waffle. The syrup runs along the edge, hugging the waffle,” said Josh Willis, senior research scientist at NASA’s Jet Propulsion Laboratory in Southern California. “That’s what Kelvin waves do. They hug the coast and raise sea level as they propagate both northward and southward from the equatorial region.”",
+        "While the sea surface height induced by El Niño is expected to subside around the end of the year, the threat of flooding will remain. Sea levels will stay high through the Pacific storm season, and the coast will continue to face big waves and high tides.",
+        "“In the 30-plus years that NASA has collected precise sea level measurements, this is the biggest El Niño we’ve seen,” said Willis. “It is now bigger, by every measure, than the 1997 El Niño. And that one was a real whopper.”",
+        "The SWOT mission was jointly developed by NASA and CNES, with contributions from the Canadian Space Agency (CSA) and the UK Space Agency. NASA’s Jet Propulsion Laboratory, managed for the agency by Caltech in Pasadena, California, leads the project’s U.S. component. For the flight system payload, NASA provided the KaRIn instrument, a GPS science receiver, a laser retroreflector, a two-beam microwave radiometer, and NASA instrument operations. CNES provided the Doppler Orbitography and Radioposition Integrated by Satellite (DORIS) system, dual frequency Poseidon altimeter (developed by Thales Alenia Space), KaRIn radio-frequency subsystem (together with Thales Alenia Space and with support from the UK Space Agency), the satellite platform, and ground operations. CSA provided the KaRIn high-power transmitter assembly. NASA provided the launch vehicle and the agency’s Launch Services Program, based at Kennedy Space Center, managed the associated launch services.",
+        "Elizabeth Vlock NASA Headquarters, Washington 202-358-1600 elizabeth.a.vlock@nasa.gov",
+        "Andrew Wang / Andrew Good Jet Propulsion Laboratory, Pasadena, Calif. 626-379-6874 / 818-393-2433 andrew.wang@jpl.nasa.gov / andrew.c.good@jpl.nasa.gov"
+      ],
+      "source": "NASA",
+      "sourceUrl": "https://www.nasa.gov/missions/swot/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline/",
+      "publishedAt": "2026-12-02",
+      "license": "NASA 教育与信息用途文本",
+      "credit": "Source: NASA. Text only; no NASA endorsement implied.",
+      "level": "B2",
+      "genre": "science",
+      "wordCount": 625,
+      "goals": [
+        "general",
+        "ielts",
+        "cet6"
+      ],
+      "examVocabulary": {
+        "ielts": 86,
+        "cet4": 80,
+        "cet6": 75
+      }
+    },
+    {
+      "id": "nasa-a391007f29d10a7f",
+      "title": "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth",
+      "description": "On Nov. 17, astronauts, cosmonauts, their families, and members of the NASA workforce gathered at Space Center Houston to celebrate the Expedition 74 crew’s return from a science e",
+      "paragraphs": [
+        "On Nov. 17, astronauts, cosmonauts, their families, and members of the NASA workforce gathered at Space Center Houston to celebrate the Expedition 74 crew’s return from a science expedition aboard the International Space Station. The event also recognized teams on Earth for helping ensure a safe and successful mission.",
+        "The evening began with remarks from Johnson Director Vanessa Wyche; Flight Operations Director Norm Knight; Dana Weigel, manager of the Low Earth Orbit Program; David Kelley, Johnson’s employee relations lead; and William Harris, the president and CEO of Space Center Houston.",
+        "“For more than 26 years, people have lived and worked continuously aboard the International Space Station,” Wyche said, “This extraordinary laboratory has enabled discoveries not possible on Earth, prepared us for long-duration missions, and expanded commercial opportunities in low Earth orbit. Expedition 74 is part of that journey.”",
+        "Knight highlighted the teamwork and collaboration necessary to overcome the challenges of sending humans into space. “Mission success doesn’t happen by itself,” Knight said. “It happens and it’s built on the crew and the ground teams working together, aligned to a common mission, resulting in an impressive team that is significantly stronger than the sum of its parts.”",
+        "Crew members at the celebration included NASA astronauts Jack Hathaway, Chris Williams, and Jessica Meir; Roscosmos cosmonauts Sergey Kud-Sverchkov and Sergei Mikaev; and ESA (European Space Agency) astronaut Sophie Adenot.",
+        "Before the crew took the stage, Expedition 73 crew member Zena Cardman carried out the tradition of striking the bell to symbolize the expedition’s completion.",
+        "From the NASA teams that work directly with the astronauts and hardware to the international and commercial partners that help bring the missing pieces to the mission, Meir considers sending humans to space “the ultimate team sport.”",
+        "Expedition 74 marked several noteworthy milestones. For the first time, every docking and berthing port on the station was occupied by a visiting vehicle at once. It also marked the first time iPhones were sent to the space station, allowing crew members to capture more of their experiences and connect with loved ones back home.",
+        "NASA astronaut Chris Williams received NASA Exceptional Bravery Honors demonstrating exceptional courage, leadership, and composure during a medical event.",
+        "During the mission, four cargo spacecraft arrived at the station delivering 29,000 pounds of food, supplies, science experiments, and mission critical hardware. The crew also dedicated 1,400 hours to scientific research and technology demonstrations and conducted three spacewalks to help prepare for future solar array installations outside the space station.",
+        "Many experiments included human health research, such as amyotrophic lateral sclerosis treatment now undergoing clinical trials on Earth and processing blood stem cell samples that can lead to improving blood disease and cancer therapies. “All the science we do has real applications and is enabled by hundreds of people working in the same direction,” Adenot said.",
+        "Reflecting on their time in space, crew members shared favorite memories of the mission. “We had a lot of hard work, but we made sure to include a lot of laughs and a lot of love as well,” Meir said. “I think that’s what really made it a successful mission.”",
+        "One meaningful space station tradition is for first-time astronauts to enter through the hatch first. Other traditions include sharing food and getting creative with it, like making space cakes for special occasions and sharing culturally inspired meals.",
+        "Following the crew’s remarks and the question-and-answer session, members of Johnson’s workforce were recognized for their dedication to solving complex problems and keeping astronaut safety at the forefront of the mission. The Expedition 74 crew, lead flight directors, the mission manager, and the space station lead increment manager nominated the teams and individuals.",
+        "The success of Expedition 74 is directly attributed to the passionate individuals who pour their heart into each mission, and into each step along the way. As Kud-Sverchkov said, “We were seven on board, but we always remember that there is a great team around the world.”"
+      ],
+      "source": "NASA",
+      "sourceUrl": "https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/",
+      "publishedAt": "2026-12-02",
+      "license": "NASA 教育与信息用途文本",
+      "credit": "Source: NASA. Text only; no NASA endorsement implied.",
+      "level": "B2",
+      "genre": "science",
+      "wordCount": 645,
+      "goals": [
+        "general",
+        "ielts",
+        "cet6"
+      ],
+      "examVocabulary": {
+        "ielts": 111,
+        "cet4": 102,
+        "cet6": 101
       }
     },
     {
