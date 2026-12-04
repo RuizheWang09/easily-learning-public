@@ -1,7 +1,7 @@
 {
   "schemaVer": 2,
-  "generatedAt": "2026-12-03T02:33:28.199Z",
-  "checkedAt": "2026-12-03",
+  "generatedAt": "2026-12-04T04:29:19.116Z",
+  "checkedAt": "2026-12-04",
   "warnings": [],
   "articles": [
     {
@@ -489,6 +489,60 @@
       "latestContentVersion": "b94526cb9ee809a6f50aef941ca77bc91853509b227d771d85e6d1ee181a42e5",
       "bytes": 5475,
       "sha256": "c6e1216e5116aaf5ba58ec2bc304eff8259f1ec18eab79c55f381c351fd9faea"
+    },
+    {
+      "id": "nasa-0a123112d543b26d",
+      "title": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
+      "description": "Dr. Lori Glaze, associate administrator for the Human Spaceflight Mission Directorate (HSMD) at NASA Headquarters in Washington, will retire, effective Thursday, Dec. 31. She has s",
+      "source": "NASA",
+      "sourceUrl": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
+      "publishedAt": "2026-12-03",
+      "license": "NASA 教育与信息用途文本",
+      "credit": "Source: NASA. Text only; no NASA endorsement implied.",
+      "level": "B2",
+      "genre": "science",
+      "wordCount": 532,
+      "goals": [
+        "general",
+        "ielts",
+        "cet6"
+      ],
+      "examVocabulary": {
+        "ielts": 85,
+        "cet4": 76,
+        "cet6": 75
+      },
+      "paragraphCount": 10,
+      "latestContentVersion": "99b70971c5bb9987ad78dd67ecf8d3f7bf3ebb52ee4c78bf6b40b237ad4db767",
+      "bytes": 4007,
+      "sha256": "ac992c3d37af9d597afeb61cf1a7f2709610041251729b7738ac7b83ddd0879c"
+    },
+    {
+      "id": "nasa-6f83f93e7875dd8e",
+      "title": "I Am Artemis: Patricia Ortiz",
+      "description": "When the Orion capsule reentered Earth’s atmosphere during the historic Artemis II test flight, Patricia Ortiz was focused on the heat shield. Her team designed a system to collect",
+      "source": "NASA",
+      "sourceUrl": "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz/",
+      "publishedAt": "2026-12-03",
+      "license": "NASA 教育与信息用途文本",
+      "credit": "Source: NASA. Text only; no NASA endorsement implied.",
+      "level": "B2",
+      "genre": "science",
+      "wordCount": 556,
+      "goals": [
+        "general",
+        "ielts",
+        "cet6"
+      ],
+      "examVocabulary": {
+        "ielts": 92,
+        "cet4": 85,
+        "cet6": 81
+      },
+      "paragraphCount": 14,
+      "latestContentVersion": "4d219e2ec6bff0c3a153cadd60407992030b1b150df32c9b445e8dfb8287bd69",
+      "bytes": 3827,
+      "sha256": "19a3c41f7cc86221ee0f6051f3a9fc4440e751c9bd51e37e6850a4dc5e839f60"
     },
     {
       "id": "nasa-508a5fbc36540070",
