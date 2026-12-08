@@ -1,7 +1,7 @@
 {
   "schemaVer": 2,
-  "generatedAt": "2026-12-07T13:43:42.989Z",
-  "checkedAt": "2026-12-07",
+  "generatedAt": "2026-12-08T14:37:55.054Z",
+  "checkedAt": "2026-12-08",
   "warnings": [],
   "articles": [
     {
@@ -489,6 +489,33 @@
       "latestContentVersion": "b94526cb9ee809a6f50aef941ca77bc91853509b227d771d85e6d1ee181a42e5",
       "bytes": 5475,
       "sha256": "c6e1216e5116aaf5ba58ec2bc304eff8259f1ec18eab79c55f381c351fd9faea"
+    },
+    {
+      "id": "nasa-72edb7483c9e0731",
+      "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
+      "description": "Seven new views from NASA’s Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the universe in high resolution and prove new technologies that ultimately wil",
+      "source": "NASA",
+      "sourceUrl": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+      "publishedAt": "2026-12-07",
+      "license": "NASA 教育与信息用途文本",
+      "credit": "Source: NASA. Text only; no NASA endorsement implied.",
+      "level": "B2",
+      "genre": "science",
+      "wordCount": 1288,
+      "goals": [
+        "general",
+        "ielts",
+        "cet6"
+      ],
+      "examVocabulary": {
+        "ielts": 184,
+        "cet4": 178,
+        "cet6": 179
+      },
+      "paragraphCount": 28,
+      "latestContentVersion": "5da77354e461313350067618b9c2eaacc023290e411209c731c6676e768464d8",
+      "bytes": 8714,
+      "sha256": "9c7deb7ce7b0cfd9bae3e474e67e5b7fa15b82052d777ceaf005ed30224cb46a"
     },
     {
       "id": "nasa-2f9e04fa91602b94",
