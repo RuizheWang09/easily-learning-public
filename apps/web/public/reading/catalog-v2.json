@@ -1,7 +1,7 @@
 {
   "schemaVer": 2,
-  "generatedAt": "2026-12-08T14:37:55.054Z",
-  "checkedAt": "2026-12-08",
+  "generatedAt": "2026-12-09T16:57:02.626Z",
+  "checkedAt": "2026-12-09",
   "warnings": [],
   "articles": [
     {
@@ -489,6 +489,60 @@
       "latestContentVersion": "b94526cb9ee809a6f50aef941ca77bc91853509b227d771d85e6d1ee181a42e5",
       "bytes": 5475,
       "sha256": "c6e1216e5116aaf5ba58ec2bc304eff8259f1ec18eab79c55f381c351fd9faea"
+    },
+    {
+      "id": "nasa-3dc38548930ab9a4",
+      "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
+      "description": "Marking the first major partnership agreement since announcing the Moon Base earlier this year, NASA signed an agreement with the Italian Space Agency (ASI) on Tuesday for the desi",
+      "source": "NASA",
+      "sourceUrl": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
+      "publishedAt": "2026-12-08",
+      "license": "NASA 教育与信息用途文本",
+      "credit": "Source: NASA. Text only; no NASA endorsement implied.",
+      "level": "B2",
+      "genre": "science",
+      "wordCount": 613,
+      "goals": [
+        "general",
+        "ielts",
+        "cet6"
+      ],
+      "examVocabulary": {
+        "ielts": 96,
+        "cet4": 86,
+        "cet6": 93
+      },
+      "paragraphCount": 11,
+      "latestContentVersion": "55d5def9f1a6717575c82b4e29e0a66e2b7d226c3400bd62917fe1a385e8a423",
+      "bytes": 4381,
+      "sha256": "d68e8b2d740caef5ee4113f6966ba3fc4f4ae7601d97a97a8d31bb87ade5e8ba"
+    },
+    {
+      "id": "nasa-a6b23be878cebe56",
+      "title": "NASA Selects First Vendors for Space Weather Constellation",
+      "description": "The first vendors to work with NASA’s reformulated Geospace Dynamics Constellation mission are Rocket Lab and Impulse Space, the agency announced Tuesday. Two complementary project",
+      "source": "NASA",
+      "sourceUrl": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/",
+      "publishedAt": "2026-12-08",
+      "license": "NASA 教育与信息用途文本",
+      "credit": "Source: NASA. Text only; no NASA endorsement implied.",
+      "level": "B2",
+      "genre": "science",
+      "wordCount": 449,
+      "goals": [
+        "general",
+        "ielts",
+        "cet6"
+      ],
+      "examVocabulary": {
+        "ielts": 73,
+        "cet4": 74,
+        "cet6": 76
+      },
+      "paragraphCount": 11,
+      "latestContentVersion": "723a84dba83db05379b3517be2ba288fb47fc4f5a086faf4525ceac6f2bbaf42",
+      "bytes": 3422,
+      "sha256": "61aa5f570d9c918b9b38b783d5e7bbf11621117e202fdf0bedd443303beb9bf8"
     },
     {
       "id": "nasa-72edb7483c9e0731",
