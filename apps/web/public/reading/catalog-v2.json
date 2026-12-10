@@ -1,7 +1,7 @@
 {
   "schemaVer": 2,
-  "generatedAt": "2026-12-09T16:57:02.626Z",
-  "checkedAt": "2026-12-09",
+  "generatedAt": "2026-12-10T18:29:03.694Z",
+  "checkedAt": "2026-12-10",
   "warnings": [],
   "articles": [
     {
@@ -489,6 +489,110 @@
       "latestContentVersion": "b94526cb9ee809a6f50aef941ca77bc91853509b227d771d85e6d1ee181a42e5",
       "bytes": 5475,
       "sha256": "c6e1216e5116aaf5ba58ec2bc304eff8259f1ec18eab79c55f381c351fd9faea"
+    },
+    {
+      "id": "nasa-4442b4d62dc90334",
+      "title": "NASA’s HiCAM Project Advances Aircraft Manufacturing Technologies",
+      "description": "NASA’s Hi-Rate Composite Aircraft Manufacturing (HiCAM) project reached a key milestone in advancing faster aircraft production when its manufacturing teams reached agreement on de",
+      "source": "NASA",
+      "sourceUrl": "https://www.nasa.gov/centers-and-facilities/langley/nasas-hicam-project-advances-aircraft-manufacturing-technologies/",
+      "publishedAt": "2026-12-10",
+      "license": "NASA 教育与信息用途文本",
+      "credit": "Source: NASA. Text only; no NASA endorsement implied.",
+      "level": "B2",
+      "genre": "science",
+      "wordCount": 286,
+      "goals": [
+        "general"
+      ],
+      "examVocabulary": {
+        "ielts": 60,
+        "cet4": 63,
+        "cet6": 59
+      },
+      "paragraphCount": 8,
+      "latestContentVersion": "9cea5187bdfdfae99c18e8af39f4c6b04fa1634192551ab96d9c3acf224bca37",
+      "bytes": 2479,
+      "sha256": "2d0ebc1619dc133d132f92d0cde3f1db13f82f41f4c95a58d1c29621fe93927c"
+    },
+    {
+      "id": "nasa-b2df2eb5edd0929c",
+      "title": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
+      "description": "Getting humans to the Moon and Mars is one challenge. Staying there is another, requiring new ways to build habitats, manufacture materials, and repair equipment far from Earth. Th",
+      "source": "NASA",
+      "sourceUrl": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/",
+      "publishedAt": "2026-12-10",
+      "license": "NASA 教育与信息用途文本",
+      "credit": "Source: NASA. Text only; no NASA endorsement implied.",
+      "level": "B2",
+      "genre": "science",
+      "wordCount": 800,
+      "goals": [
+        "general",
+        "ielts",
+        "cet6"
+      ],
+      "examVocabulary": {
+        "ielts": 135,
+        "cet4": 139,
+        "cet6": 140
+      },
+      "paragraphCount": 10,
+      "latestContentVersion": "d094fb7ad0bf61c4409cdf30a626313943d4aa91b2d53ca226b10883d7a51a57",
+      "bytes": 5953,
+      "sha256": "a47f739efdec6389ec2f872fa049a4f3a20761212f40c9880e5595fb03ff54c0"
+    },
+    {
+      "id": "nasa-0f8bbf9f837822f2",
+      "title": "NASA Awards Moon Base Transportation Engineering Support Contract",
+      "description": "NASA has selected a.i. solutions Inc. to provide engineering and mission operations support to the Moon Base Transportation Office at the agency’s Kennedy Space Center in Florida. ",
+      "source": "NASA",
+      "sourceUrl": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/",
+      "publishedAt": "2026-12-09",
+      "license": "NASA 教育与信息用途文本",
+      "credit": "Source: NASA. Text only; no NASA endorsement implied.",
+      "level": "B2",
+      "genre": "science",
+      "wordCount": 187,
+      "goals": [
+        "general"
+      ],
+      "examVocabulary": {
+        "ielts": 46,
+        "cet4": 44,
+        "cet6": 38
+      },
+      "paragraphCount": 6,
+      "latestContentVersion": "35d66eaaa0c9746e81e8c04a0c80d99afbae4095f34287fb5e733e1403a5eddc",
+      "bytes": 1586,
+      "sha256": "d24423300f9b3a7a3c3b1aaaeeeea7a05f3b82a84ff11378a660368b6c10fda2"
+    },
+    {
+      "id": "nasa-2e727026d62db4d4",
+      "title": "NASA Invites Media to Artemis III Short Stack Tanking Test",
+      "description": "Media accreditation is open for activities surrounding NASA’s Artemis III short stack tanking test at the agency’s Kennedy Space Center in Florida. This is the second SLS (Space La",
+      "source": "NASA",
+      "sourceUrl": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/",
+      "publishedAt": "2026-12-09",
+      "license": "NASA 教育与信息用途文本",
+      "credit": "Source: NASA. Text only; no NASA endorsement implied.",
+      "level": "B2",
+      "genre": "science",
+      "wordCount": 440,
+      "goals": [
+        "general",
+        "ielts",
+        "cet6"
+      ],
+      "examVocabulary": {
+        "ielts": 83,
+        "cet4": 85,
+        "cet6": 84
+      },
+      "paragraphCount": 11,
+      "latestContentVersion": "3b2444197651d930365ca34bfde237104db641d840bef27d361ef9f0af3739f5",
+      "bytes": 3277,
+      "sha256": "bce1ccadd36993d919cb446a354798aa1e2bbac95adcaf50c6bd267219d5c0e0"
     },
     {
       "id": "nasa-3dc38548930ab9a4",

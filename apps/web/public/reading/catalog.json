@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09T16:57:02.626Z",
-  "checkedAt": "2026-12-09",
+  "generatedAt": "2026-12-10T18:29:03.694Z",
+  "checkedAt": "2026-12-10",
   "sources": [
     "https://learningenglish.voanews.com/api/zmg_pl-vomx-tpeymtm",
     "https://learningenglish.voanews.com/api/zbmroml-vomx-tpeqboo_",
@@ -1175,6 +1175,137 @@
         "ielts": 74,
         "cet4": 53,
         "cet6": 44
+      }
+    },
+    {
+      "id": "nasa-4442b4d62dc90334",
+      "title": "NASA’s HiCAM Project Advances Aircraft Manufacturing Technologies",
+      "description": "NASA’s Hi-Rate Composite Aircraft Manufacturing (HiCAM) project reached a key milestone in advancing faster aircraft production when its manufacturing teams reached agreement on de",
+      "paragraphs": [
+        "NASA’s Hi-Rate Composite Aircraft Manufacturing (HiCAM) project reached a key milestone in advancing faster aircraft production when its manufacturing teams reached agreement on designs for large-scale wing and fuselage demonstrations planned for 2028 and 2029.",
+        "The progress was highlighted during a technical review and working group meetings held Nov. 3-5 at NASA’s Langley Research Center in Hampton, Virginia. More than 100 participants gathered to assess technical progress and coordinate the next steps in developing advanced composite manufacturing technologies.",
+        "Through the Advanced Composites Consortium, a 22-member public-private partnership that includes NASA, HiCAM is working with industry to develop technologies that could increase production rates for lightweight composite aircraft. These materials can reduce aircraft weight, improve fuel efficiency, and lower operating costs.",
+        "During the review, research teams presented results from initial manufacturing trials focused on improving part quality and repeatability, testing manufacturing processes on larger components, and assessing whether existing equipment can support higher production speeds. Findings from these trials will guide the development of automated industrial systems to be demonstrated later in the project. Teams also introduced predictive assembly technologies with the potential to increase manufacturing rates.",
+        "More than 20 working group sessions supported collaboration across research teams. The agreement on designs enables the procurement of specialized equipment and tooling needed to manufacture demonstration components and allows each partner to move forward with its role in the collaborative effort.",
+        "The project’s Capstone Assembly and Advanced Production Systems teams also advanced plans for the upcoming demonstrations, defining roles and responsibilities to support build schedules and formal cost proposals.",
+        "The large-scale wing and fuselage demonstrations will complete a multiyear research and development effort and help inform United States industry decisions about producing the next generation of commercial passenger aircraft.",
+        "Kimiko BookerNASA Langley Research Center"
+      ],
+      "source": "NASA",
+      "sourceUrl": "https://www.nasa.gov/centers-and-facilities/langley/nasas-hicam-project-advances-aircraft-manufacturing-technologies/",
+      "publishedAt": "2026-12-10",
+      "license": "NASA 教育与信息用途文本",
+      "credit": "Source: NASA. Text only; no NASA endorsement implied.",
+      "level": "B2",
+      "genre": "science",
+      "wordCount": 286,
+      "goals": [
+        "general"
+      ],
+      "examVocabulary": {
+        "ielts": 60,
+        "cet4": 63,
+        "cet6": 59
+      }
+    },
+    {
+      "id": "nasa-b2df2eb5edd0929c",
+      "title": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
+      "description": "Getting humans to the Moon and Mars is one challenge. Staying there is another, requiring new ways to build habitats, manufacture materials, and repair equipment far from Earth. Th",
+      "paragraphs": [
+        "Getting humans to the Moon and Mars is one challenge. Staying there is another, requiring new ways to build habitats, manufacture materials, and repair equipment far from Earth. The International Space Station provides a unique environment to test technology outside of Earth’s gravity and protective atmosphere, helping advance the tools and capabilities future explorers will need to build and maintain infrastructure on the surface of the Moon or Mars.",
+        "From self-assembling structures to welding in space, the Northrop Grumman Commercial Resupply Services 25 mission for NASA recently delivered new research sponsored by the agency and the International Space Station National Laboratory to explore innovative technologies that could help sustain a long-term human presence beyond Earth.",
+        "Imagine if large satellites and space habitats could robotically assemble themselves in space after launching in compact pieces. The Self-Assembling Robotic Modules for In-Space Infrastructure and Construction (TESSERAE Gen 5) project is testing this concept with an autonomous swarm of tiles that use magnetic edges to create structures in space. Building on previous research developed by Aurelia Institute and managed through Rendezvous Robotics, this investigation tests a set of larger, lighter tiles that magnetically connect to assemble a full spherical structure aboard the space station. Autonomous assembly enables safer construction and frees up crew time for other tasks.",
+        "Future explorers also may be able to create structures on demand, reducing the need to launch bulky equipment from Earth and preserving valuable cargo space. In a collaboration between the University of Illinois Urbana-Champaign and Champaign-Urbana Aerospace, Voyager Rapid Extrusion uses microgravity to test a method for producing strong, lightweight carbon fiber structures in space. This investigation is evaluating a resin that can be stored for months and then hardened when needed using less time and energy than traditional epoxy-curing methods. This technology could give astronauts the ability to craft lightweight beams for communications equipment and structural components at future destinations.",
+        "When NASA begins building its Moon Base and looks toward Mars, astronauts may even turn the ground beneath their boots into construction materials. Porous Lightweight Material Development (POSITIVE) is testing the capability to produce foams and porous materials aboard the space station using simulated lunar materials. Researchers from Admantis will compare materials produced in microgravity with those made on Earth to better understand how gravity affects the manufacturing process. This technology could help future explorers use locally available resources to build strong, insulated habitats, reducing dependence on supplies transported from Earth.",
+        "Once built, future structures and habitats must survive the harsh environment of space and protect crews from radiation. In an investigation supported by Aexa Aerospace, Lunar Concrete with Visual Indicator of Radiation Damage is testing a color-changing concrete made from insect-derived materials and material simulant designed to mimic resources found near the Moon’s South Pole. By exposing the material to the environment outside the space station, researchers will observe how long fluorescence lasts and how well the material withstands extreme temperatures and radiation. This technology may give astronauts a way to visually identify damage to structures and equipment, improving safety during future missions.",
+        "Although space structures are built to withstand harsh conditions, astronauts still will need to perform maintenance and repairs. While engineers use different techniques to fuse and bond metals, differences in gravity and temperature can affect how these methods perform in space.",
+        "One approach, known as brazing, joins metals by melting a filler material between them to create a stronger bond than soldering while requiring higher temperatures. NASA is studying this method as part of Solidification Using a Baffle in Sealed Ampoules-BRazing of Aluminum-alloys IN Space 2 (SUBSA-BRAINS2). Developed by the University of Kentucky and Consolidated Safety Services Inc., this investigation examines how alloys melt, flow, and solidify in microgravity. This research will help engineers understand how gravity and material movement affect the quality of metallic bonds and could improve techniques for creating stronger bonds when manufacturing spacecraft and habitats. These methods also could help repair structures that have been damaged by micrometeoroids or orbital debris.",
+        "To advance in-space manufacturing and repair capabilities, Lockheed Martin’s Joining Demonstrations In Space (JOINS) will test the welding capabilities of robotic systems in the challenging conditions of space – including vacuum, microgravity, and thermal extremes. The experiment will be exposed to the external space environment through Voyager’s Bishop Airlock, where it will conduct 24 welding and inspection demonstrations on aluminum and stainless steel. By testing the technology’s ability to reliably join and inspect metal structures, this investigation could enable future explorers to build, maintain, and repair large-scale infrastructure beyond Earth.",
+        "For more than 26 years, the International Space Station has helped uncover what it takes to live and work in space for extended periods. As NASA looks toward building habitats beyond Earth, the orbiting laboratory remains a pivotal proving ground for developing technologies that could advance construction capabilities on the Moon and Mars."
+      ],
+      "source": "NASA",
+      "sourceUrl": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/",
+      "publishedAt": "2026-12-10",
+      "license": "NASA 教育与信息用途文本",
+      "credit": "Source: NASA. Text only; no NASA endorsement implied.",
+      "level": "B2",
+      "genre": "science",
+      "wordCount": 800,
+      "goals": [
+        "general",
+        "ielts",
+        "cet6"
+      ],
+      "examVocabulary": {
+        "ielts": 135,
+        "cet4": 139,
+        "cet6": 140
+      }
+    },
+    {
+      "id": "nasa-0f8bbf9f837822f2",
+      "title": "NASA Awards Moon Base Transportation Engineering Support Contract",
+      "description": "NASA has selected a.i. solutions Inc. to provide engineering and mission operations support to the Moon Base Transportation Office at the agency’s Kennedy Space Center in Florida. ",
+      "paragraphs": [
+        "NASA has selected a.i. solutions Inc. to provide engineering and mission operations support to the Moon Base Transportation Office at the agency’s Kennedy Space Center in Florida. The office works with commercial providers to deliver the equipment and supplies needed to build and sustain the Moon Base.",
+        "The Moon Base Transportation Engineering Support (TENS) award is a fixed-price, level-of-effort task order under the company’s existing One Acquisition Solution for Integrated Services Plus contract with the U.S. General Services Administration. The task order has a total potential value of approximately $45.8 million. The base period runs from Monday, Jan. 4, through Sept. 30, 2027. If NASA exercises all four one-year options and the final two-month option, work will continue through Nov. 29, 2031.",
+        "Under TENS, engineers at NASA Kennedy will independently analyze how commercial spacecraft and their cargo will perform during launch and flight. They will review spacecraft designs and test results to help NASA assess whether a provider can meet the requirements for each delivery.",
+        "For information about NASA and agency programs, visit:",
+        "James GannonHeadquarters, Washington(202) 358‑1600james.h.gannon@nasa.gov",
+        "Kenna PellJohnson Space Center, Houston281-483-5111kenna.m.pell@nasa.gov"
+      ],
+      "source": "NASA",
+      "sourceUrl": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/",
+      "publishedAt": "2026-12-09",
+      "license": "NASA 教育与信息用途文本",
+      "credit": "Source: NASA. Text only; no NASA endorsement implied.",
+      "level": "B2",
+      "genre": "science",
+      "wordCount": 187,
+      "goals": [
+        "general"
+      ],
+      "examVocabulary": {
+        "ielts": 46,
+        "cet4": 44,
+        "cet6": 38
+      }
+    },
+    {
+      "id": "nasa-2e727026d62db4d4",
+      "title": "NASA Invites Media to Artemis III Short Stack Tanking Test",
+      "description": "Media accreditation is open for activities surrounding NASA’s Artemis III short stack tanking test at the agency’s Kennedy Space Center in Florida. This is the second SLS (Space La",
+      "paragraphs": [
+        "Media accreditation is open for activities surrounding NASA’s Artemis III short stack tanking test at the agency’s Kennedy Space Center in Florida. This is the second SLS (Space Launch System) rocket NASA will send to the launch pad this year, following its successful Artemis II mission in April.",
+        "The short stack consists of the core stage and twin solid rocket boosters without an upper stage or Orion spacecraft. NASA is targeting rollout no earlier than Monday, Dec. 28. During rollout, the rocket will travel from Kennedy’s Vehicle Assembly Building to Launch Pad 39B. Media can capture imagery of the rocket during rollout and cover tanking test activities.",
+        "Credentialing is open to United States media. The application deadline is 11:59 p.m. EST, Tuesday, Dec. 15. All accreditation requests must be submitted online at:",
+        "Media will receive a confirmation email, if approved. NASA’s media accreditation policy is available online. For questions about accreditation, or to request special logistical support, email: KSC-Media-Accreditat@mail.nasa.gov. For other questions, please contact NASA’s Kennedy Space Center newsroom at: 321-867-2468.",
+        "During the tanking test, launch teams will demonstrate countdown and tanking procedures by loading the core stage with liquid hydrogen and liquid oxygen propellants. Teams will count down to a planned hold point approximately 30 seconds before launch, drain propellants from the core stage, and then perform additional countdown demonstrations.",
+        "NASA also will evaluate the performance of newly manufactured and installed liquid hydrogen and liquid oxygen quick-disconnect interfaces following lessons learned from previous Artemis missions. The upgraded hardware is designed to improve tanking operations by reducing the risk of hydrogen leaks.",
+        "During Artemis III, the SLS rocket will launch the Orion spacecraft and its crew, comprised of NASA astronauts Randy Bresnik, Frank Rubio, Andre Douglas, and ESA (European Space Agency) astronaut Luca Parmitano, to low Earth orbit. After Orion systems checkouts, the spacecraft will, for the first time, demonstrate rendezvous and docking capabilities with test versions of commercial human landing systems in development by Blue Origin and SpaceX. This is a critical test before these systems are ready for joint missions to the Moon.",
+        "As part of a Golden Age of innovation and exploration, NASA will send Artemis astronauts on increasingly difficult missions at the lunar South Pole to explore more of the Moon than ever before. In addition to providing economic benefits and advancing scientific discovery through its Moon missions, NASA will establish an enduring human presence on the lunar surface and build on the agency’s foundation for the first crewed mission to Mars.",
+        "Learn more about the Artemis III mission:",
+        "Amber JacobsonHeadquarters, Washington202-358-1600amber.c.jacobson@nasa.gov",
+        "Tiffany FairleyKennedy Space Center, Fla.321-867-2468tiffany.l.fairley@nasa.gov"
+      ],
+      "source": "NASA",
+      "sourceUrl": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/",
+      "publishedAt": "2026-12-09",
+      "license": "NASA 教育与信息用途文本",
+      "credit": "Source: NASA. Text only; no NASA endorsement implied.",
+      "level": "B2",
+      "genre": "science",
+      "wordCount": 440,
+      "goals": [
+        "general",
+        "ielts",
+        "cet6"
+      ],
+      "examVocabulary": {
+        "ielts": 83,
+        "cet4": 85,
+        "cet6": 84
       }
     },
     {
