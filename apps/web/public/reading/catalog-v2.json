@@ -1,7 +1,7 @@
 {
   "schemaVer": 2,
-  "generatedAt": "2026-12-10T18:29:03.694Z",
-  "checkedAt": "2026-12-10",
+  "generatedAt": "2026-12-11T19:46:43.675Z",
+  "checkedAt": "2026-12-11",
   "warnings": [],
   "articles": [
     {
@@ -489,6 +489,243 @@
       "latestContentVersion": "b94526cb9ee809a6f50aef941ca77bc91853509b227d771d85e6d1ee181a42e5",
       "bytes": 5475,
       "sha256": "c6e1216e5116aaf5ba58ec2bc304eff8259f1ec18eab79c55f381c351fd9faea"
+    },
+    {
+      "id": "nasa-07785aad337902bc",
+      "title": "Free Fall without Air Resistance",
+      "description": "An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. The weight equation defines the weigh",
+      "source": "NASA",
+      "sourceUrl": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/",
+      "publishedAt": "2026-12-11",
+      "license": "NASA 教育与信息用途文本",
+      "credit": "Source: NASA. Text only; no NASA endorsement implied.",
+      "level": "B2",
+      "genre": "science",
+      "wordCount": 457,
+      "goals": [
+        "general",
+        "ielts",
+        "cet6"
+      ],
+      "examVocabulary": {
+        "ielts": 58,
+        "cet4": 56,
+        "cet6": 53
+      },
+      "paragraphCount": 9,
+      "latestContentVersion": "0aae65c8039333fe147cae3987e77b4d7840d914a096692ccbc127a00300076f",
+      "bytes": 2896,
+      "sha256": "c76536e4b13f8877c64dd9925cabd9178a38e85aedc7bdc3cfdba461841932c5"
+    },
+    {
+      "id": "nasa-2a26528de0413ae3",
+      "title": "Fuselage",
+      "description": "Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on the missi",
+      "source": "NASA",
+      "sourceUrl": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fuselage/",
+      "publishedAt": "2026-12-11",
+      "license": "NASA 教育与信息用途文本",
+      "credit": "Source: NASA. Text only; no NASA endorsement implied.",
+      "level": "B2",
+      "genre": "science",
+      "wordCount": 282,
+      "goals": [
+        "general"
+      ],
+      "examVocabulary": {
+        "ielts": 45,
+        "cet4": 40,
+        "cet6": 38
+      },
+      "paragraphCount": 3,
+      "latestContentVersion": "dd10f0e3a9169ae4f8fb2a8de1a8b64c2394c1660948a40d5bd0a3d455a8d8da",
+      "bytes": 1928,
+      "sha256": "72132c514d049a8bedede68f46414431ef98c414afda294852ecf1172d942639"
+    },
+    {
+      "id": "nasa-44b467047ef621f4",
+      "title": "Airplane Parts and Function",
+      "description": "This page shows the parts of an airplane and their functions. Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes ",
+      "source": "NASA",
+      "sourceUrl": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function/",
+      "publishedAt": "2026-12-11",
+      "license": "NASA 教育与信息用途文本",
+      "credit": "Source: NASA. Text only; no NASA endorsement implied.",
+      "level": "B2",
+      "genre": "science",
+      "wordCount": 700,
+      "goals": [
+        "general",
+        "ielts",
+        "cet6"
+      ],
+      "examVocabulary": {
+        "ielts": 71,
+        "cet4": 61,
+        "cet6": 61
+      },
+      "paragraphCount": 7,
+      "latestContentVersion": "1f341864e9f8c3678c9fbb28a959cf651a82df8dd16eb67d34dde959fd836154",
+      "bytes": 4391,
+      "sha256": "dd8bde3dbc0e960d9d5da828affcfeef76d49d916f103c86397691da3801c3d7"
+    },
+    {
+      "id": "nasa-48dca8410a46db70",
+      "title": "Basic Object Motion",
+      "description": "We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object translates, or changes location, from ",
+      "source": "NASA",
+      "sourceUrl": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
+      "publishedAt": "2026-12-11",
+      "license": "NASA 教育与信息用途文本",
+      "credit": "Source: NASA. Text only; no NASA endorsement implied.",
+      "level": "B2",
+      "genre": "science",
+      "wordCount": 285,
+      "goals": [
+        "general"
+      ],
+      "examVocabulary": {
+        "ielts": 45,
+        "cet4": 45,
+        "cet6": 44
+      },
+      "paragraphCount": 3,
+      "latestContentVersion": "20335393c6068368a88c92ed56974bf054a6ac0d88177ad8cc756d737c46edc4",
+      "bytes": 2021,
+      "sha256": "fccca72af3f40431ee6e23c0548f98424b5f542c9e9477653d38c7b615e94430"
+    },
+    {
+      "id": "nasa-702295d202587eb3",
+      "title": "Motion of Free Falling Object",
+      "description": "An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. An object that is moving only because",
+      "source": "NASA",
+      "sourceUrl": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
+      "publishedAt": "2026-12-11",
+      "license": "NASA 教育与信息用途文本",
+      "credit": "Source: NASA. Text only; no NASA endorsement implied.",
+      "level": "B2",
+      "genre": "science",
+      "wordCount": 370,
+      "goals": [
+        "general",
+        "cet6"
+      ],
+      "examVocabulary": {
+        "ielts": 54,
+        "cet4": 55,
+        "cet6": 53
+      },
+      "paragraphCount": 5,
+      "latestContentVersion": "198db150bbf42b326279c1cb86fccfc06718704e4083de92f8ea919cd4a462ff",
+      "bytes": 2502,
+      "sha256": "1e83db755a61b4ad760c87e07110f4590273c29e0b7e55cd6fadffa732afc162"
+    },
+    {
+      "id": "nasa-81b4377814b27bd4",
+      "title": "Aircraft Motion – Newton’s first law",
+      "description": "Sir Isaac Newton first presented his three laws of motion in the “Principia Mathematica Philosophiae Naturalis” in 1686. His first law states that every object remains at rest or i",
+      "source": "NASA",
+      "sourceUrl": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/",
+      "publishedAt": "2026-12-11",
+      "license": "NASA 教育与信息用途文本",
+      "credit": "Source: NASA. Text only; no NASA endorsement implied.",
+      "level": "B2",
+      "genre": "science",
+      "wordCount": 533,
+      "goals": [
+        "general",
+        "ielts",
+        "cet6"
+      ],
+      "examVocabulary": {
+        "ielts": 70,
+        "cet4": 69,
+        "cet6": 65
+      },
+      "paragraphCount": 5,
+      "latestContentVersion": "d29dce4ca29ba44c33c7003058a62b60673b5dc3dfdcfdf4cdb3670c6ae7ef91",
+      "bytes": 3389,
+      "sha256": "87d2bc0d75ab673f877c0dd8eb6b8dcfdb5925f637cd012d728f164278fe5bba"
+    },
+    {
+      "id": "nasa-a9b7459154a6e397",
+      "title": "Winglets",
+      "description": "There are many factors which influence the amount of aerodynamic drag which a body generates. Drag depends on the shape, size, and inclination, of the object, and on flow condition",
+      "source": "NASA",
+      "sourceUrl": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/winglets/",
+      "publishedAt": "2026-12-11",
+      "license": "NASA 教育与信息用途文本",
+      "credit": "Source: NASA. Text only; no NASA endorsement implied.",
+      "level": "B2",
+      "genre": "science",
+      "wordCount": 809,
+      "goals": [
+        "general",
+        "ielts",
+        "cet6"
+      ],
+      "examVocabulary": {
+        "ielts": 98,
+        "cet4": 96,
+        "cet6": 88
+      },
+      "paragraphCount": 11,
+      "latestContentVersion": "01984a06a206c08b7ad0368c1853fb1d256880f674c3c221bc6b13ada8d17644",
+      "bytes": 5059,
+      "sha256": "ca96e5ec34460e1fde31ca06cd783a22d3fbd5685f0de3eef58f0e449b3eb505"
+    },
+    {
+      "id": "nasa-c078c6b604de9ebd",
+      "title": "Falling Object with Air Resistance",
+      "description": "An object that is falling through the atmosphere is subjected to two external forces. The first force is the gravitational force, expressed as the weight of the object, and the sec",
+      "source": "NASA",
+      "sourceUrl": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/",
+      "publishedAt": "2026-12-11",
+      "license": "NASA 教育与信息用途文本",
+      "credit": "Source: NASA. Text only; no NASA endorsement implied.",
+      "level": "B2",
+      "genre": "science",
+      "wordCount": 388,
+      "goals": [
+        "general",
+        "cet6"
+      ],
+      "examVocabulary": {
+        "ielts": 45,
+        "cet4": 46,
+        "cet6": 44
+      },
+      "paragraphCount": 9,
+      "latestContentVersion": "e2d0caf62e8ecc4490b9da27d5b6e808b65c1717b978c2170b4739f8d74030fc",
+      "bytes": 2474,
+      "sha256": "ce68a0cad3cd14ca32d652c628fc7e2fc78b4fe055b40a8c1abdfe58f603986d"
+    },
+    {
+      "id": "nasa-dbad8821f6b15b40",
+      "title": "Aircraft Translations",
+      "description": "We live in world that is defined by three spatial dimensions and one time dimension. Objects can move within this domain in two ways. An object can translate, or change location, f",
+      "source": "NASA",
+      "sourceUrl": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations/",
+      "publishedAt": "2026-12-11",
+      "license": "NASA 教育与信息用途文本",
+      "credit": "Source: NASA. Text only; no NASA endorsement implied.",
+      "level": "B2",
+      "genre": "science",
+      "wordCount": 935,
+      "goals": [
+        "general",
+        "ielts",
+        "cet6"
+      ],
+      "examVocabulary": {
+        "ielts": 67,
+        "cet4": 73,
+        "cet6": 75
+      },
+      "paragraphCount": 12,
+      "latestContentVersion": "ea687430289d4b14282337093c861d229e7a775b508fb3c898a4352ccc676998",
+      "bytes": 6045,
+      "sha256": "46265b6fe99956ea0f6d22c8535a7887386df7452d3ede9181aa769a9995579f"
     },
     {
       "id": "nasa-4442b4d62dc90334",
