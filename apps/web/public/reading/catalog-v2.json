@@ -1,7 +1,7 @@
 {
   "schemaVer": 2,
-  "generatedAt": "2026-12-12T18:27:47.649Z",
-  "checkedAt": "2026-12-12",
+  "generatedAt": "2026-12-13T17:57:41.957Z",
+  "checkedAt": "2026-12-13",
   "warnings": [],
   "articles": [
     {
@@ -489,6 +489,33 @@
       "latestContentVersion": "b94526cb9ee809a6f50aef941ca77bc91853509b227d771d85e6d1ee181a42e5",
       "bytes": 5475,
       "sha256": "c6e1216e5116aaf5ba58ec2bc304eff8259f1ec18eab79c55f381c351fd9faea"
+    },
+    {
+      "id": "nasa-c10962271c1e4b95",
+      "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
+      "description": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance sa",
+      "source": "NASA",
+      "sourceUrl": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
+      "publishedAt": "2026-12-13",
+      "license": "NASA 教育与信息用途文本",
+      "credit": "Source: NASA. Text only; no NASA endorsement implied.",
+      "level": "B2",
+      "genre": "science",
+      "wordCount": 515,
+      "goals": [
+        "general",
+        "ielts",
+        "cet6"
+      ],
+      "examVocabulary": {
+        "ielts": 85,
+        "cet4": 83,
+        "cet6": 85
+      },
+      "paragraphCount": 10,
+      "latestContentVersion": "25e5cf133d808413f572ae771389d2904b65da7d64ebe72ad95f8339d0061b0f",
+      "bytes": 3728,
+      "sha256": "79dbdc2961c01911823cc75e4e2645aadfcc465776c55302b61938e98f8d70d5"
     },
     {
       "id": "nasa-07785aad337902bc",
