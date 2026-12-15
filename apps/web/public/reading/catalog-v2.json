@@ -1,7 +1,7 @@
 {
   "schemaVer": 2,
-  "generatedAt": "2026-12-14T19:32:22.113Z",
-  "checkedAt": "2026-12-14",
+  "generatedAt": "2026-12-15T23:21:44.840Z",
+  "checkedAt": "2026-12-15",
   "warnings": [],
   "articles": [
     {
@@ -489,6 +489,56 @@
       "latestContentVersion": "b94526cb9ee809a6f50aef941ca77bc91853509b227d771d85e6d1ee181a42e5",
       "bytes": 5475,
       "sha256": "c6e1216e5116aaf5ba58ec2bc304eff8259f1ec18eab79c55f381c351fd9faea"
+    },
+    {
+      "id": "nasa-78fd77c2905aa798",
+      "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
+      "description": "Editor’s note: This advisory was updated on Dec. 15, 2026, to correct the number of Dragon port relocations at the International Space Station.",
+      "source": "NASA",
+      "sourceUrl": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/",
+      "publishedAt": "2026-12-15",
+      "license": "NASA 教育与信息用途文本",
+      "credit": "Source: NASA. Text only; no NASA endorsement implied.",
+      "level": "B2",
+      "genre": "science",
+      "wordCount": 308,
+      "goals": [
+        "general"
+      ],
+      "examVocabulary": {
+        "ielts": 41,
+        "cet4": 37,
+        "cet6": 36
+      },
+      "paragraphCount": 11,
+      "latestContentVersion": "b161881825b421a6c7054adb0eeaecf252d8424db80f06887bd71a6b5569e628",
+      "bytes": 2419,
+      "sha256": "9054bebae370e1dc1f0017b64d646c8250f8ca8e4efeeee96b1cfd7c639f30e2"
+    },
+    {
+      "id": "nasa-f713cad26e4481b8",
+      "title": "NASA Invites Media to Boeing’s Starliner Launch",
+      "description": "Media accreditation now is open for the launch of NASA’s Boeing Starliner-1 mission to the International Space Station.",
+      "source": "NASA",
+      "sourceUrl": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
+      "publishedAt": "2026-12-14",
+      "license": "NASA 教育与信息用途文本",
+      "credit": "Source: NASA. Text only; no NASA endorsement implied.",
+      "level": "B2",
+      "genre": "science",
+      "wordCount": 309,
+      "goals": [
+        "general"
+      ],
+      "examVocabulary": {
+        "ielts": 70,
+        "cet4": 58,
+        "cet6": 58
+      },
+      "paragraphCount": 11,
+      "latestContentVersion": "23553df2e5a3410c2f16041548bedbbc107a5dc2e883af55c4c9412894559ba7",
+      "bytes": 2471,
+      "sha256": "26d4a552eea7ea3adbb17a79e7272ab8bdd0f7bcad4b905c2b8159e43bf4f0e2"
     },
     {
       "id": "nasa-c10962271c1e4b95",
