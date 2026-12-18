@@ -1,7 +1,7 @@
 {
   "schemaVer": 2,
-  "generatedAt": "2026-12-17T10:00:13.910Z",
-  "checkedAt": "2026-12-17",
+  "generatedAt": "2026-12-18T09:47:43.649Z",
+  "checkedAt": "2026-12-18",
   "warnings": [],
   "articles": [
     {
@@ -489,6 +489,31 @@
       "latestContentVersion": "b94526cb9ee809a6f50aef941ca77bc91853509b227d771d85e6d1ee181a42e5",
       "bytes": 5475,
       "sha256": "c6e1216e5116aaf5ba58ec2bc304eff8259f1ec18eab79c55f381c351fd9faea"
+    },
+    {
+      "id": "nasa-eda05bd59225acbd",
+      "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
+      "description": "During a fireside chat, NASA will share the vision to support the agency’s Moon Base and Artemis Programs at 10:30 a.m. EST on Monday, Dec. 21, live from the agency’s Johnson Space",
+      "source": "NASA",
+      "sourceUrl": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/",
+      "publishedAt": "2026-12-17",
+      "license": "NASA 教育与信息用途文本",
+      "credit": "Source: NASA. Text only; no NASA endorsement implied.",
+      "level": "B2",
+      "genre": "science",
+      "wordCount": 193,
+      "goals": [
+        "general"
+      ],
+      "examVocabulary": {
+        "ielts": 43,
+        "cet4": 38,
+        "cet6": 33
+      },
+      "paragraphCount": 7,
+      "latestContentVersion": "585dd02decbec6efbb940815626c0e5e4185423ae015d8298ccf2de8751ed6ae",
+      "bytes": 1524,
+      "sha256": "233e6131b503f0aa908c0bd7ee17745566ed474e34fd90d0be30e91e973e9cab"
     },
     {
       "id": "nasa-502675bf07ba5114",
