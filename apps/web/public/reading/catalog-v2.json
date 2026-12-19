@@ -1,7 +1,7 @@
 {
   "schemaVer": 2,
-  "generatedAt": "2026-12-18T09:47:43.649Z",
-  "checkedAt": "2026-12-18",
+  "generatedAt": "2026-12-19T09:22:33.655Z",
+  "checkedAt": "2026-12-19",
   "warnings": [],
   "articles": [
     {
@@ -489,6 +489,33 @@
       "latestContentVersion": "b94526cb9ee809a6f50aef941ca77bc91853509b227d771d85e6d1ee181a42e5",
       "bytes": 5475,
       "sha256": "c6e1216e5116aaf5ba58ec2bc304eff8259f1ec18eab79c55f381c351fd9faea"
+    },
+    {
+      "id": "nasa-52ebae2a3a561380",
+      "title": "NASA Takes Quantum Communications to Skies",
+      "description": "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secur",
+      "source": "NASA",
+      "sourceUrl": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
+      "publishedAt": "2026-12-18",
+      "license": "NASA 教育与信息用途文本",
+      "credit": "Source: NASA. Text only; no NASA endorsement implied.",
+      "level": "B2",
+      "genre": "science",
+      "wordCount": 786,
+      "goals": [
+        "general",
+        "ielts",
+        "cet6"
+      ],
+      "examVocabulary": {
+        "ielts": 138,
+        "cet4": 151,
+        "cet6": 142
+      },
+      "paragraphCount": 19,
+      "latestContentVersion": "3bc554393a4b1d321db187479afd13963f0e5085369a9ac08a8fee05105dbe3b",
+      "bytes": 5867,
+      "sha256": "cdb220cbf5ccd5dbd06a46c03f688d6dbdbb43856cf3881d2a06ed2a7c4fa8ff"
     },
     {
       "id": "nasa-eda05bd59225acbd",
