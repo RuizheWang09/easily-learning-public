@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T10:47:24.955Z",
-  "checkedAt": "2026-12-21",
+  "generatedAt": "2026-12-22T10:25:18.457Z",
+  "checkedAt": "2026-12-22",
   "sources": [
     "https://learningenglish.voanews.com/api/zmg_pl-vomx-tpeymtm",
     "https://learningenglish.voanews.com/api/zbmroml-vomx-tpeqboo_",
@@ -1175,6 +1175,107 @@
         "ielts": 74,
         "cet4": 53,
         "cet6": 44
+      }
+    },
+    {
+      "id": "nasa-5028b7446f974d8e",
+      "title": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
+      "description": "For 25 years, NASA’s 2001 Mars Odyssey orbiter mapped the ice, chemical makeup, and elements of the Red Planet’s surface, providing data that scientists still use today when lookin",
+      "paragraphs": [
+        "For 25 years, NASA’s 2001 Mars Odyssey orbiter mapped the ice, chemical makeup, and elements of the Red Planet’s surface, providing data that scientists still use today when looking for potential landing sites. Odyssey’s mission at Mars came to an end on Dec. 7, when the spacecraft’s propellant tanks indicated it was almost out of fuel.",
+        "The final black-and-white images the spacecraft sent to Earth include several notable features. One shows Mount Sharp and Gale Crater, the home of NASA’s Curiosity Mars rover, though the rover’s location wasn’t captured. Two images reveal cratered landscapes, one of which shows a bright white patch of sand dunes detected by Odyssey’s heat-sensitive camera.",
+        "Called the Thermal Emission Imaging System (THEMIS), that camera could take pictures in both visible and infrared light. The latter provided the first heat-vision views of Mars. Rocks, sand, and dust all emit heat at different rates; this property, known as thermal inertia, provided a way to distinguish between different kinds of materials on the planet’s surface.",
+        "Although the camera was fixed in place and designed to point at the planet’s surface, engineers at NASA’s Jet Propulsion Laboratory in Southern California, which led the mission, and Lockheed Martin, which built and operated the spacecraft, eventually devised a way for Odyssey to flip over so that THEMIS could point straight out at the planet’s horizon.",
+        "Doing this allowed scientists to study the structure of clouds high in the planet’s atmosphere. As a bonus, the new orientation also allowed the mission to capture striking features like Arsia Mons and Olympus Mons, two notable volcanoes. Using the same technique, THEMIS snapped unique glimpses of Phobos, one of Mars’ two moons.",
+        "A division of Caltech in Pasadena, California, JPL manages the Mars Odyssey Project for the agency’s Science Mission Directorate at NASA Headquarters in Washington. THEMIS was built and operated by Arizona State University in Tempe.",
+        "Andrew GoodJet Propulsion Laboratory, Pasadena, Calif.818-393-2433andrew.c.good@jpl.nasa.gov",
+        "Karen Fox / Molly WasserHeadquarters, Washington240-285-5155 / 240-419-1732karen.c.fox@nasa.gov / molly.l.wasser@nasa.gov"
+      ],
+      "source": "NASA",
+      "sourceUrl": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
+      "publishedAt": "2026-12-21",
+      "license": "NASA 教育与信息用途文本",
+      "credit": "Source: NASA. Text only; no NASA endorsement implied.",
+      "level": "B2",
+      "genre": "science",
+      "wordCount": 336,
+      "goals": [
+        "general"
+      ],
+      "examVocabulary": {
+        "ielts": 69,
+        "cet4": 64,
+        "cet6": 69
+      }
+    },
+    {
+      "id": "nasa-bad74d8359e6338c",
+      "title": "NASA Awards Contracts to Expand Moon Base Development",
+      "description": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as ",
+      "paragraphs": [
+        "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development.",
+        "The contract, including two options, is valued at approximately $160 million for integration, testing, and delivering LID-1 to the lunar surface by 2029. The first of three planned infrastructure technology demonstrations from Northrop Grumman for the Moon Base will test survive-the-night systems capable of enduring the Moon’s extreme conditions and multi-day shadow periods. Additional demonstrations will examine essential avionics, power capabilities, and the groundwork for shared surface power supporting critical payloads and other Moon Base assets.",
+        "This contract is the fifth task order for Voyager Lunar Systems as part of NASA’s CLPS (Commercial Lunar Payload Services) initiative, a key element of the agency’s Moon Base Program. In addition to this award, Voyager is making progress on ongoing CLPS contracts.",
+        "The company’s Griffin-1 mission is targeted to launch in early 2027, transporting more than 1,100 pounds of cargo near the lunar South Pole to demonstrate precision landing and heavy payload delivery. It will carry both NASA and commercial payloads, including the largest commercial payload ever delivered to the Moon, Astrolab’s FLIP (FLEX Lunar Innovation Platform) rover. Voyager’s Griffin-1 mission is designed to advance surface mobility capabilities, technology demonstrations, and long-duration lunar operations to support building the Moon Base.",
+        "NASA also has awarded a total of approximately $13.5 million to Astrolab, Max Space, and Vast for concept development of surface mating systems technologies, which will help connect future habitat and logistics elements during Phase 3 of Moon Base development in the 2030s.",
+        "This effort represents an important step toward the habitation infrastructure that will enable astronauts to live and work on the lunar surface during long-duration missions for the first time in history. The companies will produce concept development and engineering analysis to evaluate potential surface mating systems before the agency establishes detailed flight requirements. The efforts will culminate in ground testing and demonstrations by Sept. 30, 2027.",
+        "The concept development work will focus on how habitats, logistics modules, and other infrastructure delivered separately to the lunar surface by NASA and international partners, could be aligned, connected, and operated together as an integrated outpost. Similar to spacecraft docking systems, surface mating systems would need to physically connect elements, manage structural loads, and potentially enable the transfer of power, data, and other utilities, while accounting for the unique challenges of the lunar environment.",
+        "The work delivered under these contracts will help NASA identify and solve potential problems early by developing concepts and testing systems on Earth. The results will help guide future designs and standards for the mating systems that will connect infrastructure on the Moon. This early work will help ensure the systems can meet the needs of future Moon Base development.",
+        "NASA is advancing development of the Moon Base by pursuing long-term lunar exploration and infrastructure initiatives designed to enable a sustained human presence on the Moon, supported by scientific deliveries and commercial lunar landers.",
+        "Rachel KraftHeadquarters, Washington202-358-1600rachel.h.kraft@nasa.gov",
+        "Ivry Artis / Kenna PellJohnson Space Center, Houston281-483-5111ivry.artis@nasa.gov / kenna.m.pell@nasa.gov"
+      ],
+      "source": "NASA",
+      "sourceUrl": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
+      "publishedAt": "2026-12-21",
+      "license": "NASA 教育与信息用途文本",
+      "credit": "Source: NASA. Text only; no NASA endorsement implied.",
+      "level": "B2",
+      "genre": "science",
+      "wordCount": 524,
+      "goals": [
+        "general",
+        "ielts",
+        "cet6"
+      ],
+      "examVocabulary": {
+        "ielts": 93,
+        "cet4": 91,
+        "cet6": 93
+      }
+    },
+    {
+      "id": "nasa-ffc0746352c3f1be",
+      "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
+      "description": "Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring i",
+      "paragraphs": [
+        "Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and accompanied by their personal reflections.",
+        "NASA astronauts Reid Wiseman, Victor Glover, and Christina Koch, along with CSA (Canadian Space Agency) astronaut Jeremy Hansen, completed a historic flyby of the Moon in April 2026, aboard the agency’s Orion spacecraft.",
+        "The astronauts became the first humans in more than five decades to travel to the Moon and view portions of the lunar far side firsthand. They also witnessed a rare solar eclipse from deep space as the Moon passed between Orion and the Sun. The exhibit’s title, “Moon Joy,” reflects the sense of wonder and connection that the crew experienced during their journey.",
+        "“It was a privilege to be able to help tell this story in such a meaningful way,” said Wayne Saxer, exhibits manager, NASA’s Kennedy Space Center in Florida. “You get a unique perspective, to read some of the reflections the astronauts gave. Their personalities come through, and you really feel connected to this whole mission.”",
+        "The exhibit highlights the crew’s personal perspectives on the mission and features photographs selected by the astronauts themselves. To emphasize the collective nature of the experience, the crew chose not to identify which astronaut captured individual photographs.",
+        "“Moon Joy”is on display through March 7, 2027, at Gallery MCO in the pre-security area between the airport’s Terminals A and B. The exhibit is presented through a Space Act Agreement between NASA and the Greater Orlando Aviation Authority.",
+        "“Not everyone can visit a NASA center, but millions of people pass through Orlando International Airport every year,” said Brian Hughes, center director, NASA Kennedy. “Exhibits like ‘Moon Joy’ help us share not only the achievements of exploration but also the personal moments of wonder that come with it.”",
+        "NASA is now preparing for Artemis III, which will conduct one of the most ambitious and complex test missions in the agency’s history. Launching in 2027, Artemis III will send NASA astronauts Randy Bresnik, Frank Rubio, Andre Douglas, and ESA (European Space Agency) astronaut Luca Parmitano aboard the agency’s Orion spacecraft into low Earth orbit to perform a series of demonstrations with test versions of human landing systems being developed by industry partners Blue Origin and SpaceX. During the planned 14-day mission, crews and flight controllers will practice the rendezvous, docking, habitation, and operational procedures that will be essential when Artemis astronauts begin landing near the Moon’s South Pole in 2028.",
+        "Antonia Jaramillo BoteroKennedy Space Center, Fla. 321-867-2468 antonia.jaramillobotero@nasa.gov"
+      ],
+      "source": "NASA",
+      "sourceUrl": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
+      "publishedAt": "2026-12-21",
+      "license": "NASA 教育与信息用途文本",
+      "credit": "Source: NASA. Text only; no NASA endorsement implied.",
+      "level": "B2",
+      "genre": "science",
+      "wordCount": 432,
+      "goals": [
+        "general",
+        "ielts",
+        "cet6"
+      ],
+      "examVocabulary": {
+        "ielts": 83,
+        "cet4": 75,
+        "cet6": 73
       }
     },
     {
