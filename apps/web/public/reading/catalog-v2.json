@@ -1,7 +1,7 @@
 {
   "schemaVer": 2,
-  "generatedAt": "2026-12-22T10:25:18.457Z",
-  "checkedAt": "2026-12-22",
+  "generatedAt": "2026-12-23T10:20:03.134Z",
+  "checkedAt": "2026-12-23",
   "warnings": [],
   "articles": [
     {
@@ -489,6 +489,87 @@
       "latestContentVersion": "b94526cb9ee809a6f50aef941ca77bc91853509b227d771d85e6d1ee181a42e5",
       "bytes": 5475,
       "sha256": "c6e1216e5116aaf5ba58ec2bc304eff8259f1ec18eab79c55f381c351fd9faea"
+    },
+    {
+      "id": "nasa-32735b7ec05b5da9",
+      "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+      "description": "Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U.S. spacewalk 102 start times.",
+      "source": "NASA",
+      "sourceUrl": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+      "publishedAt": "2026-12-22",
+      "license": "NASA 教育与信息用途文本",
+      "credit": "Source: NASA. Text only; no NASA endorsement implied.",
+      "level": "B2",
+      "genre": "science",
+      "wordCount": 448,
+      "goals": [
+        "general",
+        "ielts",
+        "cet6"
+      ],
+      "examVocabulary": {
+        "ielts": 59,
+        "cet4": 58,
+        "cet6": 60
+      },
+      "paragraphCount": 12,
+      "latestContentVersion": "a4d0810b33c3f391f5bfc15110ab0341afab951037b80914460f62b16661210d",
+      "bytes": 3163,
+      "sha256": "c7132f3a3ff3c30c4926f62d396379f388f4773702740f97bc8a57f232af8b62"
+    },
+    {
+      "id": "nasa-8e794b3c946a1163",
+      "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+      "description": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just ",
+      "source": "NASA",
+      "sourceUrl": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
+      "publishedAt": "2026-12-22",
+      "license": "NASA 教育与信息用途文本",
+      "credit": "Source: NASA. Text only; no NASA endorsement implied.",
+      "level": "B2",
+      "genre": "science",
+      "wordCount": 1561,
+      "goals": [
+        "general",
+        "ielts",
+        "cet6"
+      ],
+      "examVocabulary": {
+        "ielts": 238,
+        "cet4": 216,
+        "cet6": 226
+      },
+      "paragraphCount": 23,
+      "latestContentVersion": "1601f9d4014d66c4e7ea3efc40e64ec29c104e52c22f8083b2e6899207234f54",
+      "bytes": 10828,
+      "sha256": "b460b72473a8ebe0b2881283cbd69c176ab4436885680dcb59b20881fed69cb9"
+    },
+    {
+      "id": "nasa-b4cd195f2183a050",
+      "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+      "description": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy ",
+      "source": "NASA",
+      "sourceUrl": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+      "publishedAt": "2026-12-22",
+      "license": "NASA 教育与信息用途文本",
+      "credit": "Source: NASA. Text only; no NASA endorsement implied.",
+      "level": "B2",
+      "genre": "science",
+      "wordCount": 492,
+      "goals": [
+        "general",
+        "ielts",
+        "cet6"
+      ],
+      "examVocabulary": {
+        "ielts": 84,
+        "cet4": 88,
+        "cet6": 80
+      },
+      "paragraphCount": 15,
+      "latestContentVersion": "7c5840ada658ec1b6bb2076030f25ec462c54cab6d9a20e045b66fb3aa3f90cf",
+      "bytes": 3460,
+      "sha256": "bdc988ca94bde52b3f256d2bbb0a332a80621b7493a5edbf95bf55f8b609cc34"
     },
     {
       "id": "nasa-5028b7446f974d8e",

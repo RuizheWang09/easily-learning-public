@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T10:25:18.457Z",
-  "checkedAt": "2026-12-22",
+  "generatedAt": "2026-12-23T10:20:03.134Z",
+  "checkedAt": "2026-12-23",
   "sources": [
     "https://learningenglish.voanews.com/api/zmg_pl-vomx-tpeymtm",
     "https://learningenglish.voanews.com/api/zbmroml-vomx-tpeqboo_",
@@ -1175,6 +1175,131 @@
         "ielts": 74,
         "cet4": 53,
         "cet6": 44
+      }
+    },
+    {
+      "id": "nasa-32735b7ec05b5da9",
+      "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+      "description": "Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U.S. spacewalk 102 start times.",
+      "paragraphs": [
+        "Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U.S. spacewalk 102 start times.",
+        "NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown unexpectedly on Dec. 21. The first spacewalk is scheduled to begin at 7:30 a.m. EST on Thursday, Dec. 24, with coverage starting at 6 a.m.",
+        "The crew is safe, and the station remains in a stable operational configuration with a second cooling loop, Loop A, operating normally. Restoring both loops to full operations provide critical redundancy for safe operations. During the spacewalks, the crew will replace a faulty pump on the station’s truss with a spare already at the space station.",
+        "NASA will stream its spacewalk coverage through a variety of platforms. Learn where to watch online:",
+        "During the Dec. 24 spacewalk, known as U.S. spacewalk 102, NASA astronaut Anil Menon and CSA (Canadian Space Agency) astronaut Joshua Kutryk will exit the space station’s Quest airlock to begin work to replace the failed pump module. The spacewalkers will prepare the faulty pump for replacement by removing fluid connections and electrical cables, as well as install jumper cables. The crew then will prepare the spare for installation on the second spacewalk.",
+        "Menon will serve as spacewalk crew member 1 and wear a suit with red stripes. Kutryk will serve as spacewalk crew member 2 and wear an unmarked suit. This spacewalk will be the sixth for Menon and the third for Kutryk.",
+        "On Saturday, Dec. 26, NASA will schedule a follow-on spacewalk, U.S. spacewalk 103, where two astronauts will remove the failed pump module and temporarily stow the unit. The crew then will install the spare pump module by hooking up bolts and electrical connectors. If time permits, the crew also will store the failed pump in its permanent storage location on the space station.",
+        "A third potential spacewalk is possible on Tuesday, Dec. 29, which would be U.S. spacewalk 104, to complete storage of the failed pump module and any final clean-up tasks required.",
+        "NASA will share additional details for U.S. spacewalks 102, 103, and 104, including coverage times, dates, and crew assignments, closer to each operation on the agency’s website and space station blog. The spacewalks will be the 287th and 288th, and, if needed, the 289th conducted in support of space station assembly, maintenance, and upgrades.",
+        "To learn more about International Space Station research, operations, and its crews, visit:",
+        "Joshua Finch / Jimi RussellHeadquarters, Washington202-358-1100joshua.a.finch@nasa.gov / james.j.russell@nasa.gov",
+        "Sandra Jones / Anna SchneiderJohnson Space Center, Houston281-483-5111sandra.p.jones@nasa.gov / anna.c.schneider@nasa.gov"
+      ],
+      "source": "NASA",
+      "sourceUrl": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+      "publishedAt": "2026-12-22",
+      "license": "NASA 教育与信息用途文本",
+      "credit": "Source: NASA. Text only; no NASA endorsement implied.",
+      "level": "B2",
+      "genre": "science",
+      "wordCount": 448,
+      "goals": [
+        "general",
+        "ielts",
+        "cet6"
+      ],
+      "examVocabulary": {
+        "ielts": 59,
+        "cet4": 58,
+        "cet6": 60
+      }
+    },
+    {
+      "id": "nasa-8e794b3c946a1163",
+      "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+      "description": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just ",
+      "paragraphs": [
+        "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also announced plans for building humanity’s first Moon Base and launched its next-generation Nancy Grace Roman Space Telescope, inspiring the world with the first images. Among other efforts, NASA strengthened its workforce, supported the National Space Policy objectives, and propelled breakthroughs in nuclear power, aeronautics, and technology.",
+        "“This was an exceptional year for NASA and the credit rightfully belongs to the tens of thousands of talented people across this agency and our partners who delivered on so many challenging objectives,” said NASA Administrator Jared Isaacman. “We took a clear vision from President Trump’s National Space Policy, and alongside the strong bipartisan support from Congress, immediately put it in practice. This was showcased during the historic Artemis II mission and commissioning of the Roman telescope, in the very meaningful steps taken toward building a Moon Base and a nuclear-powered spaceship, and in ushering in quiet supersonic flight on the wings of X-59. I am incredibly proud of what our workforce achieved in 2026, and even more excited about what’s ahead for NASA. We are just getting started.”",
+        "In March, Isaacman hosted the Ignition event, laying out NASA’s focused priorities for the years ahead. The event outlined a multi-phased approach to establishing a permanent Moon Base on the lunar surface, discussed what a continued U.S. presence in low Earth orbit could look like in the transition to a commercial space station, underscored the need to pursue science faster and more affordably, and announced new missions to advance nuclear power and propulsion development in space.",
+        "In April, over a nearly 10-day mission, NASA astronauts Reid Wiseman, Victor Glover, and Christina Koch, and CSA (Canadian Space Agency) astronaut Jeremy Hansen carried out the first crewed test of Orion’s life support, navigation and communication systems in deep space – verifying the spacecraft was ready to carry astronauts to the Moon and safely home again. The Artemis II crew members did more than deliver “Moon Joy” and share spectacular images with the world: at their farthest point, they were 252,756 miles from Earth, and over the course of their mission they traveled 695,081 miles round trip, farther from home than any humans in history, surpassing the record Apollo 13 astronauts set in 1970.",
+        "Beyond the Moon, NASA’s science missions also broke new ground in 2026. Following a successful launch in late August, the Roman telescope is already probing the mysteries of dark energy, dark matter, and distant worlds. During a short commissioning period preparing the telescope for operations, the agency released Roman’s first images on Dec. 7, as a holiday gift to humanity. The largest image contains more than 10 billion pixels, giving scientists an unprecedented view of the cosmos.",
+        "NASA’s aeronautics program delivered breakthroughs of its own. The X-59 experimental aircraft flew faster than the speed of sound for the first time this year, demonstrating quiet supersonic flight technology that could one day make commercial supersonic travel over land possible. Building on that momentum, NASA announced plans to grow its fleet of X-planes, with design work now underway on the X-70 Fractal, a new crewed high-performance research platform.",
+        "The agency also took a major step toward nuclear power and propulsion in space this year. The Space Reactor-1 (SR-1) Freedom program is beginning to take nuclear electric propulsion out of the lab, maturing the technology needed for a future human mission to Mars.",
+        "NASA and its commercial and international partners expanded what’s possible for humanity’s presence in space. The agency continued regular crew and cargo missions to the International Space Station, issued a call for proposals on commercial orbital destinations in low Earth orbit, and advanced global cooperation under President Trump’s National Space Policy. NASA also welcomed 20 new nations to the Artemis Accords this year, the most of any year since the accords launched in 2020. With Kazakhstan’s signature on Dec. 13, 79 nations are now committed to the peaceful, transparent exploration of space.",
+        "NASA’s workforce and the next generation of explorers also were a focus in 2026. The agency welcomed Matt Anderson as its 16th deputy administrator and President Trump signed an executive order establishing a NASA-led commission to advance the creation of the U.S. Space Academy, a proposed NASA-led Federal academy dedicated to combining rigorous technical education with leadership development, discipline, and a durable commitment to public service. Further, more than 7,000 people answered NASA’s call to apply for its next class of astronaut candidates, who will be selected in 2027.",
+        "In celebration of America’s 250th birthday, NASA brought its mission to communities across the country, participating in the Great American State Fair, hosting its inaugural MAX POWER expo at Kennedy Space Center in Florida, and conducting a nationwide Inspiration Tour – including a new series of flyovers at NFL and college football games – that culminated at MAX POWER.",
+        "Across exploration, science, aeronautics, technology, and workforce development, NASA transformed bold ambition into extraordinary progress in 2026. The achievements that follow capture a year of historic missions, breakthrough discoveries, and innovations that expanded what is possible for America and humanity.",
+        "In late 2025, on the same day that Isaacman took office, President Trump signed an Executive Order establishing the National Space Policy, directing a lunar landing in 2028 and the placement of initial elements of a Moon Base on the lunar surface by 2030. That alignment of presidential direction and new agency leadership set the stage for 2026. NASA began rapidly answering the call, including updating mission architecture, accelerating its Artemis program, unveiling the Moon Base Program, and more. As part of mission directorate restructuring, NASA also announced in May that it would combine its two human spaceflight programs into the Human Spaceflight Mission Directorate. These teams are responsible for the Artemis program, the Moon Base, operations in low Earth orbit, and commercial launch operations. They also provide cross support between human spaceflight, technology, and science teams, all helping advance America’s return to the Moon in preparation for sending the first astronauts to Mars.",
+        "NASA also kept its eyes on its horizon goal: sending astronauts to explore the Red Planet. Teams completed the second yearlong Mars simulated mission at the agency’s Johnson Space Center in Houston and continued conducting incredible science aboard the International Space Station like Ohalo III that may support long-term human exploration of the Moon and Mars.",
+        "Advancing early-stage technologies, flying to new heights",
+        "From Moon rovers to spacecraft that will help researchers map the Sun’s core, NASA delivered breakthroughs in critical technologies throughout 2026, advanced its X-planes, and more. Within NASA’s Research and Technology Mission Directorate announced in May, teams are developing breakthroughs in nuclear power and propulsion, aeronautics, space technology, and space communications/navigation.",
+        "In 2026, NASA pushed the frontiers of discovery further than ever, launching a record six astrophysics missions. Among them, the agency’s Roman Space Telescope was nine months ahead of schedule and on budget. From revealing the secrets of our home planet to illuminating the farthest reaches of the cosmos with breathtaking images, NASA science continues to inspire and expand humanity’s understanding of the universe and our place within it.",
+        "In May, Isaacman named a variety of new leaders, organization realignments, and identified NASA centers of excellence. Each contributes in their own ways to the missions above. A few key additional highlights noted below:",
+        "Multiple NASA workforce initiatives also were unveiled throughout the year, including ongoing opportunities to hire contractors as civil servants, which will bring a variety of core skills back in-house. The agency also worked closely with the U.S. Office of Personnel Management to launch NASA Force, an effort to recruit top talent to the agency. These and other hiring activities will bring NASA’s civil servant workforce to more than 20,000 by the end of the year. In addition to astronaut recruitment this year, the agency also announced in October it was hiring the next class of flight directors. NASA is focused on attracting the best and brightest in mission critical roles and ensuring the nation maintains its leadership in air and space.",
+        "The agency’s Office of STEM Engagement also awarded approximately $10.5 million to seven institutions, across seven states through the NASA Aerospace Skilled Technical Workforce Hubs initiative, known as NASA State Hubs, to strengthen and streamline state-based pathways that connect students with skilled technical careers critical to the nation’s aerospace workforce.",
+        "NASA’s incredible 2026 kept the agency’s name at the forefront of minds globally. That footprint grows every year as NASA connects audiences in person, online, through trusted partnerships, and more. From major public events like launch viewing activities to entertainment collaborations to responsible stewardship of NASA’s visual identity, there’s no doubt about the excitement of NASA missions as seen at every opportunity. Engagement highlights are noted below:",
+        "As one of the most recognized global brands and most followed on social media, NASA amplified its reach through force-multiplying engagement activities that generate excitement and support for the agency’s missions and help continue to foster a Golden Age of innovators and explorers.",
+        "NASA’s achievements in 2026 did more than make history: they built the foundation for what comes next. With Artemis III coming together, the Moon Base taking shape, and nuclear propulsion moving from the lab toward flight, carried by a renewed workforce, we are just getting started.",
+        "George Alderman / Cheryl WarnerHeadquarters, Washington202-358-1600george.a.alderman@nasa.gov / cheryl.m.warner@nasa.gov"
+      ],
+      "source": "NASA",
+      "sourceUrl": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
+      "publishedAt": "2026-12-22",
+      "license": "NASA 教育与信息用途文本",
+      "credit": "Source: NASA. Text only; no NASA endorsement implied.",
+      "level": "B2",
+      "genre": "science",
+      "wordCount": 1561,
+      "goals": [
+        "general",
+        "ielts",
+        "cet6"
+      ],
+      "examVocabulary": {
+        "ielts": 238,
+        "cet4": 216,
+        "cet6": 226
+      }
+    },
+    {
+      "id": "nasa-b4cd195f2183a050",
+      "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+      "description": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy ",
+      "paragraphs": [
+        "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida.",
+        "The agency is targeting no earlier than 6 a.m. EST Monday, Dec. 28, to begin the multi-hour, approximately 4-mile trek of its SLS short stack, which consists of the rocket’s core stage and solid rocket boosters without the upper stage.",
+        "A live feed of the rollout, along with the tanking test and a follow-on news conference will stream through a variety of platforms. Learn where to watch at:",
+        "The time of rollout and the tanking test is subject to change, if additional time is needed for technical preparations or weather. All times are Eastern.",
+        "6 a.m.: Live feed of rollout, Artemis III short stack views from NASA Kennedy",
+        "NASA’s crawler-transporter will carry the rocket’s 212-foot core stage and solid rocket boosters, at about 1 mph from the Vehicle Assembly Building to Launch Pad 39B, a journey that will take up to 12 hours. This is the second SLS rocket that will travel to the launch pad this year after the successful Artemis II mission in April. A 24/7 live feed of the rocket will continue while the rocket is transits to the launch pad.",
+        "7 a.m.: Artemis III short stack tanking test coverage",
+        "NASA will provide a separate feed capturing tanking activities and share real-time blog updates. Teams will load cryogenic propellants into the roughly 733,000-gallon core stage tanks to test newly redesigned, manufactured, and installed quick disconnect hardware that previously experienced hydrogen leaks during Artemis I and II missions.",
+        "The tanking test will include practicing terminal count, the final 10 minutes of the countdown. The countdown will stop just after T-30 seconds, when the ground launch sequencer hands control over to the automated launch sequencer. Teams will then reset the clock to T-10 minutes and conduct a quick disconnect pressurization test of the ground support cryogenic lines, helping prevent any contaminants from entering the system.",
+        "1 p.m.: Artemis III short stack tanking test news conference",
+        "Media previously credentialed for tanking test activities are invited to NASA Kennedy’s Press Site for this event. Additional details for an in-person opportunity to follow. To participate virtually, media must contact the NASA Kennedy newsroom no later than one hour prior to the start of the news conference at: ksc-newsroom@mail.nasa.gov. The agency’s media credentialing policy is available online.",
+        "Artemis III will launch NASA astronauts Randy Bresnik, Frank Rubio, Andre Douglas, and ESA (European Space Agency) astronaut Luca Parmitano aboard the SLS rocket and Orion spacecraft. The mission will demonstrate rendezvous and docking capabilities in low Earth orbit with test versions of commercial human landing systems needed for future lunar landings, beginning with Artemis IV in 2028.",
+        "To learn more about the Artemis III mission, visit:",
+        "Amber JacobsonHeadquarters, Washington202-358-1600amber.c.jacobson@nasa.gov",
+        "Tiffany FairleyKennedy Space Center, Fla.321-747-8306tiffany.l.fairley@nasa.gov"
+      ],
+      "source": "NASA",
+      "sourceUrl": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+      "publishedAt": "2026-12-22",
+      "license": "NASA 教育与信息用途文本",
+      "credit": "Source: NASA. Text only; no NASA endorsement implied.",
+      "level": "B2",
+      "genre": "science",
+      "wordCount": 492,
+      "goals": [
+        "general",
+        "ielts",
+        "cet6"
+      ],
+      "examVocabulary": {
+        "ielts": 84,
+        "cet4": 88,
+        "cet6": 80
       }
     },
     {
