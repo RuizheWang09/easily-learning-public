@@ -1,7 +1,7 @@
 {
   "schemaVer": 2,
-  "generatedAt": "2026-12-23T10:20:03.134Z",
-  "checkedAt": "2026-12-23",
+  "generatedAt": "2026-12-24T10:36:08.288Z",
+  "checkedAt": "2026-12-24",
   "warnings": [],
   "articles": [
     {
@@ -489,6 +489,60 @@
       "latestContentVersion": "b94526cb9ee809a6f50aef941ca77bc91853509b227d771d85e6d1ee181a42e5",
       "bytes": 5475,
       "sha256": "c6e1216e5116aaf5ba58ec2bc304eff8259f1ec18eab79c55f381c351fd9faea"
+    },
+    {
+      "id": "nasa-7980afe341d966dd",
+      "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+      "description": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing",
+      "source": "NASA",
+      "sourceUrl": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+      "publishedAt": "2026-12-23",
+      "license": "NASA 教育与信息用途文本",
+      "credit": "Source: NASA. Text only; no NASA endorsement implied.",
+      "level": "B2",
+      "genre": "science",
+      "wordCount": 543,
+      "goals": [
+        "general",
+        "ielts",
+        "cet6"
+      ],
+      "examVocabulary": {
+        "ielts": 90,
+        "cet4": 77,
+        "cet6": 73
+      },
+      "paragraphCount": 11,
+      "latestContentVersion": "397f6ee05690affb216574d15bfa4d738c314108148f92770d15a266c174287b",
+      "bytes": 3767,
+      "sha256": "21f0158988b31113cf52c560ce406fcc10fe9482c75c9d4c4022052522c99a04"
+    },
+    {
+      "id": "nasa-c1b642f09203404f",
+      "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+      "description": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole regio",
+      "source": "NASA",
+      "sourceUrl": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+      "publishedAt": "2026-12-23",
+      "license": "NASA 教育与信息用途文本",
+      "credit": "Source: NASA. Text only; no NASA endorsement implied.",
+      "level": "B2",
+      "genre": "science",
+      "wordCount": 850,
+      "goals": [
+        "general",
+        "ielts",
+        "cet6"
+      ],
+      "examVocabulary": {
+        "ielts": 152,
+        "cet4": 134,
+        "cet6": 141
+      },
+      "paragraphCount": 14,
+      "latestContentVersion": "0201a54fac3a56ec44fd9ea57a568b26f354474993bfcd9deb502a5a4b317494",
+      "bytes": 5829,
+      "sha256": "6dfe3c612f96aa1f18cc01ad0a78c4493f4235ca05e745d999fb274780a5aa39"
     },
     {
       "id": "nasa-32735b7ec05b5da9",
