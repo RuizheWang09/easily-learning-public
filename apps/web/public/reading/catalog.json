@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T11:46:02.060Z",
-  "checkedAt": "2026-12-28",
+  "generatedAt": "2026-12-29T11:14:42.512Z",
+  "checkedAt": "2026-12-29",
   "sources": [
     "https://learningenglish.voanews.com/api/zmg_pl-vomx-tpeymtm",
     "https://learningenglish.voanews.com/api/zbmroml-vomx-tpeqboo_",
@@ -6456,5 +6456,7 @@
       }
     }
   ],
-  "warnings": []
+  "warnings": [
+    "NASA: Error: NASA 没有合格英文正文"
+  ]
 }
