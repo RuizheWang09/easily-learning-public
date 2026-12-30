@@ -1,10 +1,8 @@
 {
   "schemaVer": 2,
-  "generatedAt": "2026-12-29T11:14:42.512Z",
-  "checkedAt": "2026-12-29",
-  "warnings": [
-    "NASA: Error: NASA 没有合格英文正文"
-  ],
+  "generatedAt": "2026-12-30T10:54:00.462Z",
+  "checkedAt": "2026-12-30",
+  "warnings": [],
   "articles": [
     {
       "id": "voa-5345471",
@@ -491,6 +489,31 @@
       "latestContentVersion": "b94526cb9ee809a6f50aef941ca77bc91853509b227d771d85e6d1ee181a42e5",
       "bytes": 5475,
       "sha256": "c6e1216e5116aaf5ba58ec2bc304eff8259f1ec18eab79c55f381c351fd9faea"
+    },
+    {
+      "id": "nasa-cf2888090249b79c",
+      "title": "NASA Awards Program Analysis, Support Services Contract",
+      "description": "NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract.",
+      "source": "NASA",
+      "sourceUrl": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
+      "publishedAt": "2026-12-29",
+      "license": "NASA 教育与信息用途文本",
+      "credit": "Source: NASA. Text only; no NASA endorsement implied.",
+      "level": "B2",
+      "genre": "science",
+      "wordCount": 149,
+      "goals": [
+        "general"
+      ],
+      "examVocabulary": {
+        "ielts": 32,
+        "cet4": 29,
+        "cet6": 25
+      },
+      "paragraphCount": 6,
+      "latestContentVersion": "85bae4529a905b9c70b4bd1e1811e00118b51371bc3e3bd3202b4e6140adf9c8",
+      "bytes": 1361,
+      "sha256": "f898889eb3a0533cf6ef0645bb02cbbe7fa59ff57f16e93260fea2dfae3cece5"
     },
     {
       "id": "nasa-7980afe341d966dd",

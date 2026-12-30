@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T11:14:42.512Z",
-  "checkedAt": "2026-12-29",
+  "generatedAt": "2026-12-30T10:54:00.462Z",
+  "checkedAt": "2026-12-30",
   "sources": [
     "https://learningenglish.voanews.com/api/zmg_pl-vomx-tpeymtm",
     "https://learningenglish.voanews.com/api/zbmroml-vomx-tpeqboo_",
@@ -1175,6 +1175,35 @@
         "ielts": 74,
         "cet4": 53,
         "cet6": 44
+      }
+    },
+    {
+      "id": "nasa-cf2888090249b79c",
+      "title": "NASA Awards Program Analysis, Support Services Contract",
+      "description": "NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract.",
+      "paragraphs": [
+        "NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract.",
+        "The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders has a minimum ordering value of $1 million and a maximum ordering value of $495 million. The contract’s five-year ordering period is anticipated to begin April 1, 2027, following a 45-day phase-in period.",
+        "The contractor will provide project planning and control, financial services, and associated functions to NASA Headquarters in Washington, and the agency’s Goddard Space Flight Center in Greenbelt, Maryland, as well as Langley Research Center in Hampton, Virginia. In addition, the PAAC VI contract will allow work to be performed at the vendor’s facility and other NASA locations as determined under individual task orders.",
+        "For information about NASA and agency programs, visit:",
+        "Jennifer DoorenHeadquarters, Washington202-358-1600jennifer.m.dooren@nasa.gov",
+        "Robert GarnerGoddard Space Flight Center, Greenbelt, Md.301-286-5687rob.garner@nasa.gov"
+      ],
+      "source": "NASA",
+      "sourceUrl": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
+      "publishedAt": "2026-12-29",
+      "license": "NASA 教育与信息用途文本",
+      "credit": "Source: NASA. Text only; no NASA endorsement implied.",
+      "level": "B2",
+      "genre": "science",
+      "wordCount": 149,
+      "goals": [
+        "general"
+      ],
+      "examVocabulary": {
+        "ielts": 32,
+        "cet4": 29,
+        "cet6": 25
       }
     },
     {
@@ -6456,7 +6485,5 @@
       }
     }
   ],
-  "warnings": [
-    "NASA: Error: NASA 没有合格英文正文"
-  ]
+  "warnings": []
 }
