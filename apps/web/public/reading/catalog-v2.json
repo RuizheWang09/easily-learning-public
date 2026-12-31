@@ -1,7 +1,7 @@
 {
   "schemaVer": 2,
-  "generatedAt": "2026-12-30T10:54:00.462Z",
-  "checkedAt": "2026-12-30",
+  "generatedAt": "2026-12-31T11:12:47.258Z",
+  "checkedAt": "2026-12-31",
   "warnings": [],
   "articles": [
     {
@@ -489,6 +489,87 @@
       "latestContentVersion": "b94526cb9ee809a6f50aef941ca77bc91853509b227d771d85e6d1ee181a42e5",
       "bytes": 5475,
       "sha256": "c6e1216e5116aaf5ba58ec2bc304eff8259f1ec18eab79c55f381c351fd9faea"
+    },
+    {
+      "id": "nasa-7f54bf699954e808",
+      "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
+      "description": "Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvo",
+      "source": "NASA",
+      "sourceUrl": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+      "publishedAt": "2026-12-30",
+      "license": "NASA 教育与信息用途文本",
+      "credit": "Source: NASA. Text only; no NASA endorsement implied.",
+      "level": "B2",
+      "genre": "science",
+      "wordCount": 656,
+      "goals": [
+        "general",
+        "ielts",
+        "cet6"
+      ],
+      "examVocabulary": {
+        "ielts": 93,
+        "cet4": 110,
+        "cet6": 103
+      },
+      "paragraphCount": 14,
+      "latestContentVersion": "8571ee33034c1445fbbd13366f0cd832005c53782c3e0b1bb95d81a12c86ce30",
+      "bytes": 4522,
+      "sha256": "9e172fa6808b209e5af63c5d362f25b26a7ecd7829efe2d39fd48df5d44ca0f5"
+    },
+    {
+      "id": "nasa-e8f330877bcfaa60",
+      "title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
+      "description": "Flammability test results are reported for a commercial off-the-shelf (COTS) woven fabric for use in elevated oxygen environments anticipated for future lunar and Martian missions.",
+      "source": "NASA",
+      "sourceUrl": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/",
+      "publishedAt": "2026-12-30",
+      "license": "NASA 教育与信息用途文本",
+      "credit": "Source: NASA. Text only; no NASA endorsement implied.",
+      "level": "B2",
+      "genre": "science",
+      "wordCount": 601,
+      "goals": [
+        "general",
+        "ielts",
+        "cet6"
+      ],
+      "examVocabulary": {
+        "ielts": 107,
+        "cet4": 100,
+        "cet6": 98
+      },
+      "paragraphCount": 5,
+      "latestContentVersion": "157411c2409c02101526a5a23a89bdbc9ee1415b3c4d653ec85ef37ade17734f",
+      "bytes": 4268,
+      "sha256": "64fb9f821513cc9e2d0a0dfdfac1a715978b76765b638b48cf7f0e5eefe97cf2"
+    },
+    {
+      "id": "nasa-ef13f578d656179c",
+      "title": "2026 NASA Engineering & Safety Center Honor Awards",
+      "description": "In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making.",
+      "source": "NASA",
+      "sourceUrl": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
+      "publishedAt": "2026-12-30",
+      "license": "NASA 教育与信息用途文本",
+      "credit": "Source: NASA. Text only; no NASA endorsement implied.",
+      "level": "B2",
+      "genre": "science",
+      "wordCount": 723,
+      "goals": [
+        "general",
+        "ielts",
+        "cet6"
+      ],
+      "examVocabulary": {
+        "ielts": 123,
+        "cet4": 118,
+        "cet6": 130
+      },
+      "paragraphCount": 35,
+      "latestContentVersion": "3fc74a7dfe8723ade251b84296ed392100fb369424f3d204c5b0839f3c028051",
+      "bytes": 6025,
+      "sha256": "0b75c29e3a2dd83fe6c517b8ef5e4206f47d00b78dd1ee12a493a4fcf4453bbc"
     },
     {
       "id": "nasa-cf2888090249b79c",
