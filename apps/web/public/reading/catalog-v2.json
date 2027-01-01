@@ -1,7 +1,7 @@
 {
   "schemaVer": 2,
-  "generatedAt": "2026-12-31T11:12:47.258Z",
-  "checkedAt": "2026-12-31",
+  "generatedAt": "2027-01-01T11:18:21.381Z",
+  "checkedAt": "2027-01-01",
   "warnings": [],
   "articles": [
     {
@@ -489,6 +489,33 @@
       "latestContentVersion": "b94526cb9ee809a6f50aef941ca77bc91853509b227d771d85e6d1ee181a42e5",
       "bytes": 5475,
       "sha256": "c6e1216e5116aaf5ba58ec2bc304eff8259f1ec18eab79c55f381c351fd9faea"
+    },
+    {
+      "id": "nasa-dfdce0165ba5a48d",
+      "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+      "description": "On Dec. 30 President Donald J. Trump signed the bipartisan NASA Authorization Act of 2026 into law, providing legislative direction and authorizing funding levels for the agency fo",
+      "source": "NASA",
+      "sourceUrl": "https://www.nasa.gov/news-release/nasa/",
+      "publishedAt": "2027-01-01",
+      "license": "NASA 教育与信息用途文本",
+      "credit": "Source: NASA. Text only; no NASA endorsement implied.",
+      "level": "B2",
+      "genre": "science",
+      "wordCount": 447,
+      "goals": [
+        "general",
+        "ielts",
+        "cet6"
+      ],
+      "examVocabulary": {
+        "ielts": 80,
+        "cet4": 73,
+        "cet6": 72
+      },
+      "paragraphCount": 7,
+      "latestContentVersion": "2887135e4263273b5f078e0e24326570b4c2fa727267bb090d56c4aea8b53493",
+      "bytes": 3369,
+      "sha256": "59f1775899ad313acd46dbb0c81d0ce740f292a781eed6f05219c3bd87eb3d92"
     },
     {
       "id": "nasa-7f54bf699954e808",
